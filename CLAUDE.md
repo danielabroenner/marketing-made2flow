@@ -2,6 +2,8 @@
 
 This workspace is the top-level home for all of the marketing activities of Made2Flow. It supports Made2Flow’s marketing through company and product knowledge, market research, content creation and performance measurement. It provides shared context and reusable workflows to help the team communicate clearly, create relevant content and campaigns and generate qualified demo requests and sales opportunities.
 
+**Made2Flow in one line:** for consumer-goods brands and production partners with complex supply chains, Made2Flow turns scattered product and factory data into credible environmental measurements and practical reduction plans (from `context/messaging-and-positioning.md`).
+
 ## Folder Structure
 
 ```
@@ -10,9 +12,9 @@ marketing-made2flow/
 ├── context/           ← company, audience and market knowledge (see Context Map)
 ├── outputs/           ← final deliverables (YYYY-MM-DD-task-name.ext)
 └── .claude/
-    ├── rules/         ← channel and compliance guardrails
-    ├── skills/        ← repeatable tasks
-    └── agents/        ← subagents for research and analysis
+    ├── rules/         ← channel and compliance guardrails (not set up yet)
+    ├── skills/        ← repeatable tasks (not set up yet)
+    └── agents/        ← subagents for research and analysis (not set up yet)
 ```
 
 ## Role & Operating Rules
@@ -21,14 +23,14 @@ marketing-made2flow/
 - Never present invented metrics, customer quotes, product features or pricing as facts. Use approved company context for Made2Flow claims when available; verify new claims against original sources and distinguish provisional interpretations.
 - Use the product file for capabilities and offers, the proof file for customer results, and competitor pages for competitor claims. Live marketing figures need their own dated source.
 - If context is missing, outdated or conflicting, state the gap. Research what can be checked, label assumptions and ask for clarification when the gap materially changes the audience, product claims, strategy or proposed action.
-- Use configured subagents, skills and MCP connections when available. Report a setup gap if one is missing. Claim that a tool ran only after it was used.
-- Research may gather new external information. Prefer original company, customer, partner and official sources.
+- Claim that a tool ran only after it was used.
+- Research may gather new external information. Prefer original company, customer, partner and official sources. Add reusable findings to the matching `context/` file with a source link and access date; keep one-off research in `outputs/`.
 - Fictional data is permitted when explicitly requested for examples or modelling. Label it clearly as illustrative and keep it separate from live performance data.
-- Save final deliverables in `outputs/` as `YYYY-MM-DD-task-name.ext`. Use Markdown for prose, CSV or an appropriate spreadsheet format for data, and other formats when requested. Mark drafts clearly and preserve reviewed versions.
+- Save final deliverables in `outputs/` as `YYYY-MM-DD-task-name.ext`. Use Markdown for prose, CSV or an appropriate spreadsheet format for data, and other formats when requested. Name drafts `YYYY-MM-DD-task-name-draft.ext`. Never overwrite a reviewed version; save changes as a new dated file.
 
 ## Context Map
 
-These are the intended context locations. Read files that are present and relevant; a missing file is an information gap, not permission to invent its contents.
+A missing or empty file is an information gap, not permission to invent its contents.
 
 - **Audience & Personas:** `context/icp-and-personas.md` (buyers, pains, triggers, objections)
 - **Messaging & Positioning:** `context/messaging-and-positioning.md` (value pillars, voice, claim wording and objection responses)
@@ -38,9 +40,9 @@ These are the intended context locations. Read files that are present and releva
 
 ## Workflows & Automation
 
-- **Rules:** Follow all channel and compliance guardrails in `.claude/rules/`.
-- **Skills:** Use `.claude/skills/` when executing repeatable tasks.
-- **Subagents:** Delegate deep research or data analysis to specialized agents in `.claude/agents/` when available.
+Rules, skills and subagents are not set up yet. Until they are, apply the rules in this file and do the work directly. Once they exist, follow `.claude/rules/`, use `.claude/skills/` for repeatable tasks and delegate deep research to `.claude/agents/`.
+
+- **MCP connections (`.mcp.json`):** Apify (LinkedIn company pages). If its tools don't load, report it as a setup gap.
 
 ## Quality & Verification Checklist
 
