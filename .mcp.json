@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dataforseo": {
+      "type": "http",
+      "url": "https://mcp.dataforseo.com/v3/mcp"
+    },
+    "apify": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=search-actors,fetch-actor-details,call-actor"
+    }
+  }
+}
