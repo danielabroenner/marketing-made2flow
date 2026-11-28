@@ -10,8 +10,6 @@
 - **Third-party:** reported by an independent source (analyst, trade press, standards body).
 - **Our view:** our own interpretation or hypothesis.
 
-**Research status:** a first pass, accessed 2026-11-28. Carbon Trail, Carbonfact and Fairly Made findings come from their own websites, with a link on each finding. Some subpages (e.g. Carbonfact's LCA and DPP pages, Fairly Made's Ecodesign and DPP pages) are not yet read. Re-check any finding before using it in external copy, and never name a competitor in public copy without approval.
-
 **Never** publish negative claims about a competitor, or comparative claims ("better than X", "the only…") in outward copy, without legal review and evidence.
 
 ## 2. Competitive Landscape
@@ -72,10 +70,3 @@ These are hypotheses to test, not claims. Use only capabilities from `product-an
 
 - **Why it matters (our view):** brands get reduction options grounded in their suppliers' real processes, which may be easier to defend internally and to fund.
 - **Why customers choose Made2Flow:** open question; needs win/loss interviews. Partner and investor endorsements are labelled context, not proof.
-
-## 5. Gaps
-
-- No win/loss data: who Made2Flow actually meets in deals is unknown.
-- Competitor pricing: none of the three publishes prices. Carbon Trail and Carbonfact show packaging; Fairly Made prices by scope and number of references.
-- Partner facts in §2 (Apparel Impact Institute, RESET Carbon) still need source URLs.
-- Possible additional rivals to check: TrusTrace, Worldly, Sustainalytics/ESG data vendors, Sphera, consultancies offering supplier programmes. (Apparel Impact Institute is a partner: see §2.)
