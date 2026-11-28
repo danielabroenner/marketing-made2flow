@@ -11,7 +11,8 @@ Shared home for Made2Flow's marketing: company and product knowledge, audience a
 | `outputs/` | Final deliverables, named `YYYY-MM-DD-task-name.ext` |
 | `.claude/rules/` | Channel and compliance guardrails (not set up yet) |
 | `.claude/skills/` | Repeatable tasks, e.g. `made2flow-brand-voice/` (not set up yet) |
-| `.claude/agents/` | Research and analysis subagents (not set up yet) |
+| `.claude/agents/` | Research and analysis subagents: `competitor-researcher` (comparisons, profiles, keyword gaps, LinkedIn company content) |
+| `.mcp.json` | Tool connections: DataForSEO (keyword data) and Apify (LinkedIn company pages). Both log in through the browser; no credentials are stored |
 
 ## Ground rules
 
