@@ -10,7 +10,7 @@ Shared home for Made2Flow's marketing: company and product knowledge, audience a
 | `context/` | Source-of-truth knowledge: ICP and personas, messaging and positioning (incl. voice and objections), product and offers, competitors, proof and metrics |
 | `outputs/` | Final deliverables, named `YYYY-MM-DD-task-name.ext` |
 | `.claude/rules/` | Channel and compliance guardrails (not set up yet) |
-| `.claude/skills/` | Repeatable tasks, e.g. `made2flow-brand-voice/` (not set up yet) |
+| `.claude/skills/` | Repeatable tasks: `made2flow-brand-voice/` (voice, messaging, audience and content rules for all copy) |
 | `.claude/agents/` | Research and analysis subagents (none yet) |
 | `.mcp.json` | Tool connections: Apify (LinkedIn company pages). Logs in through the browser; no credentials are stored |
 

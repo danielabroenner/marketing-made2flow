@@ -47,11 +47,12 @@ Prefer original sources. Add reusable findings to the matching `context/` file w
 | Item | Purpose | Status |
 | --- | --- | --- |
 | `.claude/rules/` | Channel and compliance guardrails | Not set up yet |
-| `.claude/skills/` | Repeatable tasks | Not set up yet |
+| `.claude/skills/` | Repeatable tasks: `made2flow-brand-voice` (voice, messaging, audience, content rules) | Set up |
 | `.claude/agents/` | Research and analysis subagents | Not set up yet |
 | Apify MCP (`.mcp.json`) | LinkedIn company pages | Configured |
+| Humanizer plugin ([blader/humanizer](https://github.com/blader/humanizer)) | Humanising pass in `made2flow-brand-voice` (skill `humanizer:humanizer`) | Installed |
 
-Until rules, skills and agents exist, follow this file and do the work directly. If a tool fails to load, report it as a setup gap. Say a tool ran only after it has run.
+Use a skill or agent when one covers the task (for any copy, `made2flow-brand-voice`). Otherwise follow this file and do the work directly. If a tool fails to load, report it as a setup gap. Say a tool ran only after it has run.
 
 ## Before You Finish
 
