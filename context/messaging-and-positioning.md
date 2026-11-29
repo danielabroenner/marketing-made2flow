@@ -1,111 +1,177 @@
 # Made2Flow: Messaging and Positioning
 
-**Reviewed:** 29 November 2026
+**Last reviewed:** 29 November 2026
 
-Read this before you write content, email sequences or battlecards. Facts are sourced. Positioning, voice rules and sales responses are proposed guidance. If a detail is missing, check it. Do not invent it.
+## Usage rules
+
+This file defines Made2Flow's working positioning, messaging pillars, claim guardrails, differentiation hypotheses and objection-handling guidance. Brand voice and writing rules live in the `brand-content` skill.
+
+It draws on Made2Flow's public communications. Proposed positioning, messaging and differentiation hypotheses are working recommendations, not confirmed internal brand strategy.
+
+Use alongside:
+
+- `product-and-offers.md` for product capabilities, commercial offers and the CTA.
+- `icp-and-personas.md` for audience-specific needs, motivations and buying triggers.
+- `proof-and-metrics.md` for customer evidence and quantitative claims.
+- `competitors.md` for competitive intelligence.
 
 ## 1. Positioning
 
-For consumer-goods brands and production partners with complex supply chains, Made2Flow turns scattered product and factory data into credible environmental measurements and practical reduction plans. It connects supplier data, product insights and investment modelling to help teams decide where to act.
+### Positioning statement
 
-**Core message:** Understand your environmental impact and know where to act.
+Made2Flow helps brands and manufacturers turn complex supply chain data into actionable decarbonisation strategies. By connecting environmental measurement with product decisions, supplier benchmarking and intervention planning, Made2Flow enables businesses to identify where to reduce impact, prioritise investments and coordinate environmental improvements across their supply chains.
 
-### How Made2Flow frames itself (sourced)
+### Industry focus
 
-Use these as evidence of the company's own language. They aren't buyer research.
+Fashion and textiles are Made2Flow's core industry focus. Its solutions address the environmental and operational challenges associated with complex, multi-tier supply chains, including:
 
-| Framing | Source |
-| --- | --- |
-| "Leading Decarbonisation Solutions for Consumer Goods" (homepage headline). "Leading" is a self-claim: don't reuse it without proof. | [Homepage](https://www.made2flow.com/), accessed 2026-11-29 |
-| Help brands "measure, reduce and report their environmental footprint", "from raw materials to finished products". | [Homepage](https://www.made2flow.com/), accessed 2026-11-29 |
-| Clients "lack a systematic solution to model multiple decarbonisation pathways using real-time, validated data". | Tal Shogol, CEO, [Fashion for Good interview](https://www.fashionforgood.com/our_news/in-conversation-with-made2flow-gathering-healthy-impact-data-across-the-supply-chain/), 19 Feb 2025 |
-| Teams struggle "in demonstrating the specific value their sustainability efforts bring to each department". | Same interview |
-| "Measure, Plan, Act" and "Made 2 create impact." | Website (observed at 28 Nov review) |
+- Fragmented environmental data across international supplier networks.
+- Limited visibility into material, production and facility-level impacts.
+- Environmental considerations in garment design, material selection and sourcing decisions.
+- Supplier engagement across different languages, systems and levels of digital maturity.
+- Increasing product transparency and environmental disclosure requirements.
+- Prioritisation of supplier decarbonisation initiatives within commercial and operational constraints.
 
-Use [audience and personas](icp-and-personas.md) for the reader and [product and offers](product-and-offers.md) for supported capabilities.
+Made2Flow's capabilities also extend to the wider consumer goods industry. Adapt industry terminology, examples and messaging to the target audience rather than defaulting to generic sustainability language.
 
-| Pillar | Value to communicate | How the offer supports it |
-| --- | --- | --- |
-| **A. Make data usable** | Build a clearer basis for environmental decisions. | Standardise and validate data, collect supplier inputs and explain how gaps are filled. |
-| **B. Improve product decisions** | Understand the impact of material and production choices. | Product life cycle assessment (LCA), EcoDesign and sourcing scenarios. LCA assesses environmental impacts across defined life-cycle stages. |
-| **C. Plan practical supplier action** | Compare actions using estimated impact, investment and feasibility. | Supplier benchmarking, intervention-budget modelling, tailored plans and progress tracking. |
+### Core message
 
-For brand decision-makers, explain the business value. Discuss investment and costs when relevant to the decision. Keep modelled benefits separate from achieved savings.
+**Know where to reduce impact, how to act and where to invest.**
 
-**France:** do not lead with the French Textile Environmental Cost. It can be mentioned as one supported disclosure, but it is not a campaign angle.
+### Supporting narrative
 
-## 2. Brand voice
+Understanding environmental impact is only the starting point. Businesses also need to understand which materials, processes and suppliers contribute to that impact, which improvements are feasible and where available resources can make a meaningful difference.
 
-**Observed:** active, practical and collaborative. A problem comes first, then the solution.
+Made2Flow connects environmental data with practical business decisions, helping organisations move from measurement towards targeted action.
 
-**Writing rules:**
+### Existing company communication
 
-- Use plain English, short sentences and British spelling.
-- Do not use em-dashes.
-- Write for one reader per asset: brands or suppliers.
-- Spell the name **Made2Flow**. Use "Made 2 …" wordplay only in headlines, once per asset.
-- Explain each acronym the first time you use it.
-- Start with a specific business problem. Explain how Made2Flow solves it. Add sourced proof.
-- Treat suppliers as partners.
-- Say what AI actually does, for example "validates data".
+Made2Flow's public communication emphasises:
 
-Use the existing CTA where it fits: "Request a demo with an expert." (Website)
+- Measuring, reducing and reporting environmental footprints.
+- Environmental visibility from raw materials to finished products.
+- Validated supply chain data as the foundation for decarbonisation.
+- Modelling alternative reduction pathways.
+- Demonstrating the business value of sustainability initiatives across departments.
 
-## 3. What to say and avoid
+Recognisable brand expressions include:
 
-- **Voice DOs:**
-  - **Lead with a number, then its basis.** "78% T1-3 traceability for XD Connects' Iqoniq apparel collection", not "high-quality data". Say what it was measured on (client, tiers, scope).
-  - **Be specific about scope.** Name the Scope (1, 2, 3), the tier (T1-T3), the impact (GHG, water, waste) and the unit (tCO2e).
-  - **Say "reduction", show the pathway.** Talk about modelled interventions, with estimated cost per tCO2e and payback labelled as modelled. Mention achieved cuts only where a case in `proof-and-metrics.md` reports them (none currently does).
-  - **Name the real constraint.** Budget, data gaps, supplier motivation, deadlines. Sustainability leads live with these daily.
-  - **Treat suppliers as production partners.** Show what they can gain (client relationships, possible efficiency savings, credibility), not only what they owe.
-  - **Speak to each function.** Sourcing hears lead times and supplier fit, product hears materials and EcoDesign, finance hears investment and payback.
-  - **Cite the standard or regulation precisely.** GHG Protocol, ISO 14040/44, PEF, CSRD, ESPR/DPP, EPR, with the actual requirement, not a scare. Check current scope before use: the EU Omnibus simplification has narrowed which companies CSRD covers.
-  - **Admit uncertainty.** Label modelled or estimated data as such; credibility is the product.
-- **Voice DON'Ts:**
-  - **No generic green claims.** Avoid "eco-friendly", "green", "sustainable" or "climate friendly" as standalone claims. From 27 September 2026, the EU Empowering Consumers Directive (EU) 2024/825 bans such generic claims to consumers unless backed by recognised excellent environmental performance. It targets consumer claims, but Made2Flow's brand clients must follow it, so Made2Flow's copy should model the fix.
-  - **No neutrality or offset promises.** Never "carbon neutral", "net zero product" or "climate positive".
-  - **No moralising or guilt.** Don't lecture an industry the team came from; no "fashion is killing the planet" openers.
-  - **No hype without proof.** No "revolutionary", "game-changing" or "leading". For AI, follow the writing rule above.
-  - **No blaming suppliers.** Don't frame manufacturers as the problem or the polluters.
-  - **No unsourced industry stats.** Skip recycled "fashion = 10% of emissions" lines unless you cite a current source.
-  - **No overclaiming certainty.** Don't call modelled or proxy data "exact" or "100% accurate".
-  - **No naming customers without permission.** Undisclosed case studies stay undisclosed.
-  - **No jargon without payoff.** Define BOP (Bill of Processes), ROCR (Return on Carbon Reduction, Made2Flow's term in the retailer case) or PEF (Product Environmental Footprint) on first use.
+- "Measure, Plan, Act."
+- "Made 2 create impact."
+- "Leading Decarbonisation Solutions for Consumer Goods."
 
-Take figures only from `proof-and-metrics.md`, and give each one a source, date and project scope. Keep modelled savings separate from achieved reductions. Check regulatory claims before publishing.
+The last expression is an existing company self-description. Do not reuse leadership or superiority claims without supporting evidence.
 
-## 4. Differentiation
+## 2. Messaging pillars
 
-What sets Made2Flow apart is the combination of features below. Describe each point only in the wording of `product-and-offers.md`.
+| Pillar                                        | Core value                                                                                          | Product foundation                                                                                   |
+| --------------------------------------------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| **Build a reliable data foundation**          | Make environmental decisions with more consistent, transparent and usable supply chain information. | Supplier engagement, data collection, validation and standardisation.                                |
+| **Make impact-informed business decisions**   | Integrate environmental considerations into product development, sourcing and disclosure.           | Product LCA, EcoDesign, sourcing scenarios and product-level reporting.                              |
+| **Prioritise and coordinate decarbonisation** | Understand where to act, evaluate potential investments and coordinate supplier improvements.       | Supplier benchmarking, intervention-budget modelling, personalised recommendations and action plans. |
 
-**Lead with:**
+### Messaging principles
 
-- **From data to action plans.** Model intervention budgets and targets, tailor recommendations, and manage action plans across stakeholders (Supplier Level). This is the strongest point: no rival reviewed describes plans run with suppliers through to delivery (*Our view*, from `competitors.md`, checked 2026-11-29).
-- **Process-level supplier benchmarking.** Compare supplier performance at process level and identify impact drivers (Supplier Level).
+- Lead with customer value rather than a list of product features.
+- Connect technical capabilities to practical business decisions.
+- Present sustainability as relevant to commercial and operational performance, not solely environmental reporting.
+- Recognise constraints such as limited budgets, incomplete data, supplier engagement and competing business priorities.
+- Select messaging pillars according to the audience, buying stage and campaign objective.
+- Select regulatory and disclosure topics according to the geographic market, customer needs and buying triggers. Do not assume regulatory compliance is the primary purchase motivation.
 
-**Support with:**
+## 3. Messaging and claim guardrails
 
-- **Supplier-friendly data collection.** Suppliers answer questionnaires through their preferred channels, with no onboarding or training required. This covers suppliers only; brand-side setup may still need work. Some rivals now accept suppliers' existing files or run free supplier networks, so don't make this the lead point.
-- **Sourcing scenarios.** Model the effect of changing supplier quantity allocations (Product Level, quantities allocation).
-- **Two-sided offer.** Manufacturers can also measure facilities, set targets, run action plans and share data with clients.
+### What to communicate
 
-**Don't lead with:** LCA, EcoDesign, DPP, primary data or AI. Competitors offer them too.
+- Specific customer problems and practical solutions.
+- Environmental measurement within clearly defined boundaries.
+- Data validation, enrichment and transparent assumptions.
+- Potential reduction opportunities and how they can be evaluated.
+- Estimated investment requirements and environmental benefits.
+- Supplier collaboration and shared improvement opportunities.
+- Relevant business value for sustainability, sourcing, product and finance teams.
 
-Test each point against the buyer's own workflow. Never say a competitor lacks a feature without evidence. Who offers what is in `competitors.md`.
+### What to avoid
 
-## 5. Objection responses
+- Generic environmental claims such as "eco-friendly", "green", "sustainable" or "climate positive" without substantiation. Generic environmental claims to consumers are restricted under the EU Empowering Consumers Directive (2024/825); verify the current rules before referencing it.
+- Unsupported carbon neutrality, net-zero product or emissions reduction promises.
+- Guaranteed savings, ROI, payback or regulatory compliance.
+- Unsupported superiority claims such as "leading", "unique", "best-in-class" or "industry-first".
+- Promotional clichés such as "game-changing", "revolutionary" or "transformative".
+- Moralising, fear-based messaging or blaming suppliers.
+- Unsourced industry statistics.
+- Presenting estimated, modelled or secondary data as exact.
+- Technical terminology that does not contribute to the reader's understanding.
 
-These are draft response directions, not validated sales objections. Frequency is unknown until sales calls are reviewed.
+### Evidence and credibility
 
-Acknowledge the concern → explain the relevant capability → suggest a concrete test.
+Evidence rules live in `proof-and-metrics.md`, section 1. Use only figures listed there. Treat partnerships, awards and investors as credibility signals, not proof, and verify regulatory requirements, deadlines and thresholds before referencing them.
 
-| Objection | Response direction |
-| --- | --- |
-| We already use ERP, PLM or traceability software. | Start with existing data. The site says Made2Flow works with over 25 data gatekeepers (PLM, ERP, traceability). None are named on the site (press names Infor PLM and Frontier.cool), so confirm the buyer's system before promising a connector. |
-| Suppliers will not join another platform. | Explain the questionnaire workflow: suppliers answer through their preferred channels without platform onboarding. Be clear about the inputs they still need to provide. |
-| Our data is incomplete. | Explain how gaps are filled. Show how much is primary data and which secondary assumptions are used. |
-| How credible is AI-filled data? | Explain what the AI does (validates and harmonises data) and which sources fill gaps. Point to case depth, e.g. Saitex's 95 new emission factors for chemicals. Do not quote the 76% or Promocean 78% scores. |
-| Our budget is limited. | Compare intervention costs, payback and estimated reductions using one facility's real inputs. Never promise a fixed return. |
-| Is our data safe? | The site shows an ISO 27001 certificate and says the service is hosted in Germany. Confirm scope and documents with the team before quoting either. |
-| Why a smaller vendor? | Use published cases and named partners as labelled context (e.g. the Apparel Impact Institute benchmark, the 2025 Just Style Excellence Award for supply chain decarbonisation). Endorsements from partners or investors are context, not proof. |
+## 4. Competitive differentiation
+
+The following are working differentiation hypotheses based on publicly documented Made2Flow capabilities. Validate and refine them through competitor research and customer evidence.
+
+### Potential lead differentiation
+
+**Connecting environmental measurement with supplier-level decarbonisation planning.**
+
+Made2Flow connects environmental data with process-level supplier benchmarking, intervention-budget modelling, personalised reduction recommendations and multi-stakeholder action plan management.
+
+Potential customer value: help sustainability teams determine not only where environmental impact occurs, but which interventions to prioritise, what they could cost and how to coordinate action across their supply chains.
+
+### Supporting differentiation territories
+
+| Territory                                    | Potential value                                                                                                                                                             |
+| -------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Supplier-friendly data collection**        | Lower participation barriers by allowing suppliers to provide information through existing communication channels without platform onboarding for questionnaire completion. |
+| **Process-level supplier insights**          | Identify environmental impact drivers at facility and production-process level.                                                                                             |
+| **Commercially informed reduction planning** | Evaluate interventions according to estimated environmental impact, investment requirements and operational feasibility.                                                    |
+| **Impact-informed sourcing**                 | Model the environmental implications of allocating production quantities across suppliers.                                                                                  |
+| **Two-sided solution**                       | Support both brands and manufacturers in environmental measurement and improvement planning.                                                                                |
+
+### Shared category capabilities
+
+LCA, EcoDesign, Digital Product Passports, primary data collection and AI-supported workflows are also communicated by competitors.
+
+These capabilities remain valuable when relevant to customer needs. However, do not present them as exclusive differentiators without evidence.
+
+### Competitive messaging rules
+
+- Distinguish competitive messaging gaps from verified product differences.
+- Prioritise differentiation that addresses a meaningful customer problem.
+- Do not infer missing functionality from missing website information.
+- Validate comparative statements against current competitor research.
+- Do not claim superiority, exclusivity or competitive advantage without supporting evidence.
+
+`competitors.md`, section 3, records how each hypothesis holds up against current competitors.
+
+## 5. Objection handling
+
+These are proposed response directions based on Made2Flow's capabilities and potential buyer concerns. They are not validated sales objections.
+
+Use the following framework:
+
+**Acknowledge the concern → Understand the existing situation → Explain the relevant capability → Suggest a concrete next step.**
+
+| Potential objection                               | Response direction                                                                                                         | Suggested validation step                                         |
+| ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| We already use ERP, PLM or traceability software. | Explore how existing information could support environmental assessments. Do not assume existing systems need replacing.   | Review the customer's current systems and available data sources. |
+| Suppliers won't adopt another platform.           | Explain how suppliers can respond through existing communication channels without onboarding for questionnaire completion. | Demonstrate the supplier questionnaire experience.                |
+| Our data is incomplete.                           | Explain validation, enrichment and the use of secondary data to address information gaps.                                  | Discuss a representative supplier data sample.                    |
+| How reliable is AI-validated data?                | Explain what AI validates, how inconsistencies are identified and how data gaps are addressed.                             | Demonstrate the validation process and treatment of assumptions.  |
+| Our budget is limited.                            | Explain how interventions can be evaluated against estimated environmental reductions and investment requirements.         | Explore a representative facility or intervention scenario.       |
+| We already have an LCA solution.                  | Understand whether existing workflows extend into supplier-level intervention planning and investment decisions.           | Map the customer's existing measurement-to-action workflow.       |
+| Is our data secure?                               | Provide verified information about security and data management. Do not make unsupported certification or hosting claims.  | Request current security documentation from the Made2Flow team.   |
+| Why should we choose Made2Flow?                   | Connect relevant capabilities to the customer's specific challenges, supported by applicable customer evidence.            | Demonstrate the workflow most relevant to the customer's needs.   |
+
+Suggested validation steps are sales recommendations, not confirmed standard services or commercial offers.
+
+## 6. Key sources
+
+- [Made2Flow homepage](https://www.made2flow.com/)
+- [About Made2Flow](https://www.made2flow.com/about)
+- [Made2Flow Product Level](https://www.made2flow.com/product-level)
+- [Made2Flow Supplier Level](https://www.made2flow.com/supplier-level)
+- [Made2Flow Data Gathering](https://www.made2flow.com/data-gathering)
+- [Fashion for Good: Interview with Made2Flow CEO Tal Shogol, February 2025](https://www.fashionforgood.com/our_news/in-conversation-with-made2flow-gathering-healthy-impact-data-across-the-supply-chain/)
+- [Made2Flow Customer Case Studies](https://www.made2flow.com/case-studies)

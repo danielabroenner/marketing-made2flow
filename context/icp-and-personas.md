@@ -1,80 +1,370 @@
-# Made2Flow: Audience and personas
+# Made2Flow: ICP and Personas
 
-**Updated:** 29 November 2026
+**Last reviewed:** 29 November 2026
 
-## Overview
+## Usage rules
 
-This guide proposes three ideal customer profiles (ICPs) based on Made2Flow’s published offers, customer cases and existing industry research.
+This file defines potential customer segments, buyer personas, pain points and buying triggers based on Made2Flow's published solutions, customer cases and industry research.
 
-An ICP describes a company that may be a good fit. A persona describes a person involved in buying or using the solution. Segment boundaries, buyer needs, purchase roles and research channels remain hypotheses to refine through research and company feedback.
+Industry research supports the underlying challenges. ICP prioritisation, buyer motivations, purchasing authority and qualification criteria remain working hypotheses until validated through CRM data, sales feedback or customer interviews.
 
-## Three possible ICPs
+Related context:
 
-| Possible ICP                           | Main need to test                                                                | Evidence of fit                                                                                                              | Key question                                                                         |
-| -------------------------------------- | -------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| **Mid-market European fashion brands** | Understand product impact, guide design choices and support product disclosures. | Product life cycle assessment (LCA), EcoDesign and disclosure support. bonprix's product-passport pilot shows the use case, though at a large brand. Mid-market size and European focus remain hypotheses. | Does the recurring need justify the price and setup?                                 |
-| **Large fashion brands and retailers** | Prioritise supplier actions and allocate a decarbonisation budget.               | Supplier benchmarking, intervention modelling and action plans; a published retailer case shows plan delivery.               | Can it support the supplier programme and work with existing tools?                  |
-| **Garment and textile manufacturers**  | Respond to client data requests and identify production improvements.            | A manufacturer-facing offer and the published Saitex case. Export focus is a possible subsegment.                            | Who pays, what data will clients accept and what work must the manufacturer provide? |
+- `product-and-offers.md`: Product capabilities and offers.
+- `messaging-and-positioning.md`: Messaging and objection handling.
+- `proof-and-metrics.md`: Customer evidence.
+- `competitors.md`: Competitive intelligence.
 
-The segments can overlap. The CEO names "fashion brands and manufacturers" as customers and says 20% of clients are in other, unnamed sectors ([Fashion for Good interview](https://www.fashionforgood.com/our_news/in-conversation-with-made2flow-gathering-healthy-impact-data-across-the-supply-chain/), 19 Feb 2025). Public evidence supports these use cases, rather than a ranking by commercial value. Pricing, implementation effort, preferred company sizes and buying speed remain unconfirmed.
+## 1. Market and industry focus
 
-## Personas
+Fashion and textiles are Made2Flow's core area of expertise. Its solutions serve brands, retailers, manufacturers and suppliers operating across complex supply chains.
 
-These are possible purchase roles. A champion builds internal support; a budget approver authorises spending. One person may hold both roles.
+The wider consumer goods sector represents an adjacent market, supported by published work with Promocean. In February 2025, Made2Flow's CEO reported that 20% of clients operated outside fashion and textiles. This is a historical figure, not a confirmed current distribution.
 
-| Persona                                                 | Possible purchase role                                                | Priorities                                                           | Challenge to test                                                  | Relevant Made2Flow support                                                        |
-| ------------------------------------------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------ | --------------------------------------------------------------------------------- |
-| **Sustainability Manager at a mid-sized brand**         | Champion and day-to-day user; usually needs a manager or director to approve spending. | Product impact data, supplier responses and credible reporting with a small team. | Data requests and reporting deadlines exceed the time and tools available. | Supplier questionnaires, data validation, product LCA and EcoDesign comparisons. |
-| **Head of Sustainability / CSO at a brand**             | Champion; may approve spending.                                       | Credible data, climate targets and internal support.                 | Supplier data gaps make reduction options hard to compare.         | Supplier benchmarking, intervention modelling and coordinated action plans.       |
-| **Sourcing / Product Director at a brand**              | User or influencer; may share decision authority.                     | Margin, lead times, supplier relationships and product decisions.    | Impact data arrives too late or adds work without a clear benefit. | EcoDesign comparisons and supplier insights to inform design and sourcing.        |
-| **CFO / Finance at a brand**                            | Budget approver or financial reviewer.                                | Required investment, expected benefits and financial risk.           | Costs, payback and uncertainty are unclear.                        | Intervention-budget modelling to compare estimated costs and reduction potential. |
-| **Procurement / Sustainability Lead at a manufacturer** | User or champion; an owner or operations leader may approve spending. | Client relationships, useful impact data and production performance. | Client requests exceed available data or capacity.                 | Product measurement, client data sharing and facility action planning.            |
+## 2. Ideal customer profiles
 
-Capabilities support these needs; they do not guarantee savings, contract wins or financial returns.
+### ICP 1: Mid-sized fashion and apparel brands
 
-## Research channels to explore
+**Characteristics:** Multiple collections, materials and suppliers; international supply chains; dedicated sustainability responsibilities, potentially within a small team.
 
-These are possible sources to test, rather than confirmed buyer habits.
+**Needs:**
 
-| Persona                     | Possible sources                                                                                          |
-| --------------------------- | --------------------------------------------------------------------------------------------------------- |
-| Sustainability lead / manager | Fashion for Good, Global Fashion Agenda, Apparel Impact Institute, Cascale, Just Style and The Interline. |
-| Sourcing / Product Director | Product lifecycle management (PLM) vendors, trade publications and industry events.                       |
-| Finance                     | Internal business cases, supplier proposals and advisers.                                                 |
-| Manufacturer lead           | Client requests, industry associations, trade events and group networks.                                  |
+- Collect and validate supplier environmental data.
+- Reduce manual data collection and processing.
+- Measure product environmental footprints.
+- Inform design, sourcing and supplier improvement decisions.
+- Prepare environmental disclosures.
+- Demonstrate the business value of sustainability initiatives.
 
-## Problems & pain points 
+**Relevant solutions:** Data Gathering, Product Level, Supplier Level.
 
-These are working hypotheses drawn from Made2Flow's published cases and offer, not interview findings. Test them before using them as facts in copy.
+**Evidence of fit:** Made2Flow's fashion-focused offering and published customer cases. European Fashion Alliance research identifies financial, technological and regulatory barriers affecting European fashion SMEs.
 
-1. **Fragmented supply chain data:** many formats across PLM, ERP and traceability systems.
-2. **Data gaps:** unknown Tier 2–3 suppliers and missing primary data.
-3. **Budget constraints:** money for decarbonisation is limited and needs a business case.
-4. **No data-to-action framework:** measurement does not turn into costed, tracked interventions.
-5. **Low supplier motivation:** suppliers may see data requests as cost with no return.
+**Qualification question:** Is the environmental data or reduction-planning challenge significant enough to justify the investment and implementation effort?
 
-- **Why current approaches may fall short:** spend-based or secondary-data footprints may not be detailed enough to steer investment, and one-off studies do not track progress.
-- **Time cost:** collecting and checking supplier data takes up a small team's time (to test with mid-sized brands).
-- **Financial cost:** interventions chosen without cost or payback estimates. Regulatory exposure depends on company size: check current CSRD scope after the EU Omnibus simplification, which has narrowed coverage, and check ESPR/DPP and EPR timelines per product group.
-- **Opportunity cost:** sustainability teams struggle to show value to sourcing, product and strategy. Made2Flow's CEO names this pain too (Fashion for Good interview, 2025): it's the company's view, not buyer research.
-- **Emotional tension:** a public target with no credible path, fear of greenwashing claims and supplier friction.
+### ICP 2: Large fashion brands and retailers
 
-For mid-sized brands (ICP 1), the more likely pains are product-level: impact data for design choices and product disclosures, with a small team. France-specific disclosure is not a lead angle.
+**Characteristics:** Extensive supplier networks, complex product portfolios, established sustainability functions and multiple internal stakeholders.
 
-## Triggers to test
+**Needs:**
 
-- A new climate target or a supplier programme launch.
-- A product disclosure or DPP requirement for a product group.
-- A large retail partner or investor asking for product or supplier data.
-- A new PLM or ERP project that changes how product data is held.
+- Establish multi-tier environmental visibility.
+- Obtain granular primary supplier data.
+- Identify facility and process-level impact hotspots.
+- Prioritise decarbonisation investments.
+- Coordinate supplier action plans and track progress.
+- Align sustainability with sourcing, product and financial decisions.
 
-## Objections
+**Relevant solutions:** Data Gathering, Supplier Level, Product Level and confirmed Company Level capabilities.
 
-See `messaging-and-positioning.md`
+**Evidence of fit:** Global retailer and bonprix customer cases. McKinsey's Tier 2 emissions research (2025), conducted with Made2Flow, identifies limitations of industry-average emissions data and the need for financially informed supplier interventions.
 
-## Anti-personas (hypotheses: likely poor fit)
+**Qualification question:** Can Made2Flow support the required programme complexity, stakeholder collaboration and technology environment?
 
-- **Small DTC brands with a handful of suppliers:** likely need a quick product footprint, not supplier programmes.
-- **Buyers who only want a compliance checkbox:** no intent to act on suppliers, so the action-planning capabilities add little.
-- **Companies outside consumer goods:** Made2Flow's published cases and offer focus on textiles and consumer goods. About 20% of clients are in other sectors (CEO, 2025), so check which sectors before ruling one out.
-- **Brands with no budget for interventions:** intervention-budget modelling needs some spend to work with.
+### ICP 3: Garment and textile manufacturers
+
+**Characteristics:** Production facilities serving brand customers, environmental data requests and potentially limited measurement expertise or access to capital.
+
+**Needs:**
+
+- Measure product and facility environmental footprints.
+- Respond to customer environmental data requests.
+- Identify production improvement opportunities.
+- Develop facility-specific targets and action plans.
+- Evaluate potential operational and energy efficiency improvements.
+- Share environmental information with customers.
+
+**Relevant solutions:** Manufacturer Solutions, Data Gathering, Supplier Level.
+
+**Evidence of fit:** Made2Flow's manufacturer offering and Saitex case. Stockholm Environment Institute research (2026) identifies organisational capacity, data availability and assessment complexity as manufacturer challenges.
+
+**Qualification question:** Who requires the environmental information, who funds the initiative and what internal resources are available?
+
+### ICP 4: Other consumer goods brands and suppliers
+
+**Characteristics:** Complex product portfolios, fragmented environmental information and multi-tier supplier relationships.
+
+**Needs:**
+
+- Standardise and enrich product data.
+- Establish supply chain transparency.
+- Measure environmental impacts across product categories.
+- Support disclosure requirements and impact-informed business decisions.
+
+**Relevant solutions:** Data Gathering, Product Level and other capabilities according to the use case.
+
+**Evidence of fit:** Promocean's published project covering promotional products, point-of-sale products and packaging.
+
+**Market status:** Adjacent market opportunity. Product-market fit across additional industries remains unvalidated.
+
+## 3. Qualification criteria
+
+| Dimension          | Positive fit signal                                                      |
+| ------------------ | ------------------------------------------------------------------------ |
+| Industry           | Fashion, textiles or relevant consumer goods.                            |
+| Complexity         | Multiple suppliers, facilities, materials, products or production tiers. |
+| Data challenge     | Fragmented, incomplete or inconsistent environmental information.        |
+| Business need      | Measurement, disclosure, sourcing or impact reduction requirements.      |
+| Internal ownership | Identifiable stakeholder responsible for the initiative.                 |
+| Commercial need    | Need to justify investment or improve existing workflows.                |
+| Purchase readiness | Active project, buying trigger, internal champion or decision process.   |
+| Solution fit       | Requirements align with documented Made2Flow capabilities.               |
+
+Distinguish company fit, buying intent and purchase readiness. A relevant company is not necessarily ready to buy.
+
+### Potential poor-fit signals
+
+- No identifiable environmental data or impact management need.
+- Requirements outside Made2Flow's capabilities.
+- Insufficient budget or internal resources for the intended project.
+- Unwillingness to provide necessary data.
+- No identifiable project owner.
+
+Do not exclude prospects solely on company size, sustainability maturity or absence of an existing decarbonisation programme. Measurement and compliance projects may provide valid entry points.
+
+Employee thresholds, revenue ranges and minimum budgets remain unconfirmed.
+
+## 4. Buyer personas
+
+### Sustainability Manager
+
+**Buying role:** Internal champion and day-to-day user.
+
+**Responsibilities:** Environmental data collection, supplier engagement, impact measurement, reporting and sustainability initiatives.
+
+**Challenges:**
+
+- Fragmented data and incomplete supplier responses.
+- Manual collection and reporting workloads.
+- Limited internal resources and cross-functional support.
+- Difficulty translating environmental measurement into practical recommendations.
+- Pressure to demonstrate commercial value and credible progress.
+
+**Motivations:** Deliver reliable results, reduce operational friction and gain internal support.
+
+**Decision criteria:** Data credibility, usability, supplier participation, implementation effort and workflow compatibility.
+
+**Relevant value:** Supplier-friendly data collection, validation, product LCA and actionable environmental insights.
+
+**Industry evidence:** Vogue Business Sustainability Leaders Survey (2025); European Fashion Alliance research.
+
+### Head of Sustainability / CSO
+
+**Buying role:** Strategic sponsor, champion or budget approver.
+
+**Priorities:** Climate targets, environmental strategy, credible reporting and organisational alignment.
+
+**Challenges:** Limited multi-tier visibility, intervention prioritisation, budget constraints and difficulty demonstrating business value.
+
+**Motivations:** Deliver credible progress against environmental commitments and secure organisational support.
+
+**Decision criteria:** Scalability, measurement credibility, strategic fit and stakeholder coordination.
+
+**Relevant value:** Supplier benchmarking, reduction-pathway modelling, intervention budgets and action plans.
+
+### Sourcing / Procurement Director
+
+**Buying role:** Functional influencer or shared decision-maker.
+
+**Priorities:** Supplier performance, costs, lead times, production capacity and relationships.
+
+**Challenges:** Environmental data arrives too late or lacks sufficient detail to inform sourcing decisions.
+
+**Motivations:** Incorporate environmental considerations without compromising commercial priorities.
+
+**Decision criteria:** Supplier participation, operational feasibility and workflow compatibility.
+
+**Relevant value:** Process-level supplier insights, quantities allocation modelling and supplier recommendations.
+
+**Industry evidence:** McKinsey apparel sourcing executive research (2024).
+
+### Product Development / Design Director
+
+**Buying role:** Functional influencer or user.
+
+**Priorities:** Materials, product design, collection development, product performance and cost.
+
+**Challenges:** Limited environmental information when design decisions are made; difficulty comparing alternatives.
+
+**Motivations:** Incorporate environmental considerations earlier in product development.
+
+**Decision criteria:** Usability, relevant data and compatibility with design workflows.
+
+**Relevant value:** Product LCA, EcoDesign, preferred-material management and scenario comparisons.
+
+### CFO / Finance Director (hypothesis)
+
+**Buying role:** Possible economic buyer or financial evaluator. Not a confirmed buying role: use the finance lens in messaging, but do not present finance as a known decision-maker.
+
+**Priorities:** Investment requirements, financial risk, resource allocation and business value.
+
+**Challenges:**
+
+- Unclear intervention costs and potential returns.
+- Competing investment priorities.
+- Shared supplier networks that complicate investment responsibility.
+
+**Motivations:** Establish a commercially defensible approach to environmental investment.
+
+**Decision criteria:** Commercial viability, credible assumptions, implementation costs and evidence of value.
+
+**Relevant value:** Intervention-budget modelling and comparison of estimated reductions against investment requirements.
+
+**Industry evidence:** McKinsey Tier 2 research (2025); EY supply chain decarbonisation analysis (2026).
+
+### Manufacturer Sustainability Lead
+
+**Buying role:** Internal champion and user.
+
+**Priorities:** Product and facility measurement, customer data requests and environmental performance.
+
+**Challenges:** Repeated information requests, fragmented production data, methodological complexity and limited resources.
+
+**Motivations:** Maintain credibility with brand customers and identify improvement opportunities.
+
+**Decision criteria:** Data credibility, internal effort and customer acceptance of environmental information.
+
+**Relevant value:** Product and facility measurement, data sharing and reduction planning.
+
+### Manufacturer Operations Director / Owner
+
+**Buying role:** Strategic sponsor, economic buyer or operational evaluator.
+
+**Priorities:** Production efficiency, operating costs, machinery performance and customer relationships.
+
+**Challenges:** Margin pressure, limited access to capital and uncertainty over feasible environmental interventions.
+
+**Motivations:** Improve environmental performance while maintaining commercial competitiveness.
+
+**Decision criteria:** Operational feasibility, investment requirements and potential efficiency improvements.
+
+**Relevant value:** Facility-level insights, tailored recommendations and intervention planning.
+
+### Buying committee
+
+| Role                  | Potential stakeholder                               |
+| --------------------- | --------------------------------------------------- |
+| Internal champion     | Sustainability Manager                              |
+| Strategic sponsor     | Head of Sustainability / CSO                        |
+| Economic buyer        | CFO, executive leadership or business owner         |
+| Functional influencer | Sourcing, procurement and product teams             |
+| Technical evaluator   | IT and data teams                                   |
+| Commercial evaluator  | Procurement and legal teams                         |
+| End user              | Sustainability, product, sourcing or facility teams |
+| External stakeholder  | Suppliers and implementation partners               |
+
+One person may hold multiple roles. Do not infer purchasing authority solely from job title.
+
+## 5. Industry-supported pain points
+
+### Data and operational challenges
+
+- Fragmented environmental information across suppliers and business systems.
+- Limited primary data and visibility beyond Tier 1.
+- Administrative burden from repeated supplier requests and reporting.
+- Environmental assessment complexity and limited technical resources.
+
+**Evidence:** McKinsey Tier 2 research (2025); Stockholm Environment Institute (2026); Vogue Business (2025).
+
+### Measurement-to-action gap
+
+- Difficulty identifying effective supplier interventions.
+- Limited ability to evaluate specific interventions using industry-average data.
+- Difficulty prioritising facilities, processes and reduction opportunities.
+- Need for deeper upstream supplier relationships and cross-functional coordination.
+
+**Evidence:** McKinsey Tier 2 research (2025); McKinsey apparel sourcing research (2024).
+
+### Commercial and financial challenges
+
+- Limited sustainability budgets and competing business priorities.
+- Difficulty justifying environmental investments.
+- Manufacturer financing constraints.
+- Shared suppliers complicating responsibility for intervention funding and allocation of environmental benefits.
+- Financial, technological and regulatory barriers affecting European fashion SMEs.
+
+**Evidence:** European Fashion Alliance (2024–2025); EY (2026); Apparel Impact Institute; BoF–McKinsey State of Fashion 2025.
+
+### Organisational challenges
+
+- Limited support for sustainability initiatives from other business functions.
+- Tension between supplier environmental requirements and margin pressures.
+- Limited capacity to balance measurement, reporting and improvement initiatives.
+
+**Evidence:** Vogue Business Sustainability Leaders Survey (2025); European Fashion Alliance research.
+
+Personal motivations, career pressures and reputational concerns remain buyer hypotheses.
+
+### Regulatory pressures
+
+Textile apparel is a priority product group under the EU Ecodesign for Sustainable Products Regulation (ESPR) Working Plan 2025–2030.
+
+Product environmental data, traceability and Digital Product Passport readiness may create purchase triggers for businesses selling into the EU.
+
+Verify regulatory applicability, requirements and implementation dates before external use.
+
+**Evidence:** European Commission textile apparel and DPP guidance.
+
+## 6. Buying triggers and discovery channels
+
+### Buying triggers
+
+| Trigger        | Potential signal                                            |
+| -------------- | ----------------------------------------------------------- |
+| Regulatory     | New applicable reporting or disclosure requirements.        |
+| Strategic      | Climate targets or sustainability commitments.              |
+| Commercial     | Environmental data requests from customers or investors.    |
+| Operational    | Existing data workflows becoming difficult to manage.       |
+| Technological  | New ERP, PLM or traceability implementation.                |
+| Organisational | New sustainability leader or team expansion.                |
+| Financial      | Budget allocation for environmental initiatives.            |
+| Product        | New collections, material strategies or EcoDesign projects. |
+| Supplier       | New supplier engagement or decarbonisation programme.       |
+
+Use these signals for account research, prioritisation and campaign relevance. A trigger is not proof of purchase intent.
+
+### Potential discovery channels
+
+- Industry organisations: Fashion for Good, Global Fashion Agenda, Apparel Impact Institute and Cascale.
+- Trade publications: Vogue Business, Just Style and The Interline.
+- Industry conferences and trade events.
+- LinkedIn and professional networks.
+- Peer recommendations and customer referrals.
+- Sustainability consultants and existing technology partners.
+
+These are potential channels, not validated acquisition channels or buyer media habits.
+
+## 7. Information gaps
+
+Validate through CRM data, customer interviews and sales feedback:
+
+- Highest-value customer segments and preferred company sizes.
+- Geographic priorities and willingness to pay.
+- Actual buyer responsibilities and purchasing authority.
+- Sales cycles, contract values and implementation capacity.
+- Pain points and triggers most frequently associated with purchases.
+- Common objections, competing solutions and reasons for lost deals.
+- Effective customer acquisition channels.
+- Customer retention and expansion opportunities.
+
+## 8. Key sources
+
+### Company and customer evidence
+
+- [Made2Flow website](https://www.made2flow.com/)
+- [Made2Flow customer cases](https://www.made2flow.com/case-studies)
+- [Manufacturer solutions](https://www.made2flow.com/for-suppliers)
+- [Fashion for Good CEO interview, February 2025](https://www.fashionforgood.com/our_news/in-conversation-with-made2flow-gathering-healthy-impact-data-across-the-supply-chain/)
+
+### Industry research
+
+- [McKinsey: Sustainable style — How fashion can reduce Tier 2 emissions (2025)](https://www.mckinsey.com/industries/retail/our-insights/sustainable-style-how-fashion-can-reduce-tier-2-emissions). Research conducted with Made2Flow; not independent product validation.
+- [McKinsey: Reimagining the apparel value chain amid volatility (2024)](https://www.mckinsey.com/industries/retail/our-insights/reimagining-the-apparel-value-chain-amid-volatility)
+- [Vogue Business: Sustainability Leaders Survey (2025)](https://www.vogue.com/article/sustainability-leaders-on-2025s-seismic-vibe-shift). Limited survey sample.
+- [European Fashion Alliance: Status of European Fashion (2024)](https://www.europeanfashionalliance.org/news/the-status-of-european-fashion-report-2024)
+- [European Fashion Alliance: Needs of the European Creativity-Driven Fashion Industry (2025 report, released 2026)](https://www.europeanfashionalliance.org/news/report-on-the-needs-of-the-european-creativity-driven-fashion-industry). SME research, not specifically mid-sized Made2Flow prospects.
+- [Stockholm Environment Institute: Environmental data and EU circular textile regulation (2026)](https://www.sei.org/publications/eu-circular-textile-regulation/). Exploratory manufacturer research.
+- [EY: Fashion supply chain decarbonisation (2026)](https://www.ey.com/en_gl/insights/sustainability/how-fashion-can-accelerate-supply-chain-decarbonization)
+- [Apparel Impact Institute: Sustainable Finance](https://apparelimpact.org/sustainable-finance/)
+- [BoF–McKinsey: State of Fashion 2025](https://www.businessoffashion.com/reports/news-analysis/the-state-of-fashion-2025-bof-mckinsey-report/)
+- [European Commission: Textile Apparel and Digital Product Passports](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en)

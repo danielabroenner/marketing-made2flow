@@ -1,93 +1,206 @@
-# Made2Flow: Product and offers
+# Made2Flow: Product and Offers
 
-**Updated:** 29 November 2026
+**Last reviewed:** 29 November 2026
 
-What Made2Flow is, what it sells and how a buyer can engage. Facts come from Made2Flow's website unless another source is given. Lines marked *Unverified* come from third-party directories and need confirming with the company.
+## Usage rules
 
-## Rules for using this file
+This file contains product capabilities documented in Made2Flow's public communications. Customer benefits describe the intended value of these capabilities, not guaranteed or independently verified outcomes.
 
-- Describe only the capabilities listed here, in the website's wording.
-- Take numbers and customer results from [proof-and-metrics.md](proof-and-metrics.md). Take tone and claim wording from [messaging-and-positioning.md](messaging-and-positioning.md).
-- The solution groups follow the website's navigation. They are not price packages.
-- When you mention AI, say what it does (validates, standardises, recommends). The homepage itself says "AI-powered platform"; don't copy that phrase on its own.
+- Use this file as the primary reference for Made2Flow's product functionality.
+- Do not invent features, integrations, pricing, commercial offers or customer results.
+- Use `proof-and-metrics.md` for quantitative claims and customer evidence.
+- Treat undocumented capabilities as unconfirmed, not unavailable.
+- Verify ambiguous claims against official sources before using them externally.
 
-## 1. Company at a glance
+## 1. Company and product overview
 
-| Fact | Detail | Source |
-| --- | --- | --- |
-| What it is | "A sustainability technology platform helping fashion and textile brands measure, reduce and report their environmental footprint." | [Homepage](https://www.made2flow.com/), accessed 2026-11-29 |
-| Homepage headline | "Leading Decarbonisation Solutions for Consumer Goods" | [Homepage](https://www.made2flow.com/), accessed 2026-11-29 |
-| Leadership | Tal Shogol, co-founder and CEO. Atnyel Guedj, Head of Product. | [Fashion for Good interview](https://www.fashionforgood.com/our_news/in-conversation-with-made2flow-gathering-healthy-impact-data-across-the-supply-chain/), 19 Feb 2025; [Just Style](https://www.just-style.com/featured-company/2025-made2flow/), 2025 |
-| Location | Described as "Berlin-based" by a client. *Unverified:* directories list a registered address in Ludwigsfelde (Brandenburg). | [bonprix press release](https://www.bonprix.no/corporate/newsroom/news/mehr-transparenz-ber-produktherkunft-und-umweltauswirkungen-bonprix-launcht-badekollektion-mit-sustainability-passport), 6 Jun 2024; [Startbase](https://www.startbase.de/organization/made2flow/) |
-| Founded | *Unverified:* 2019 | [CB Insights](https://www.cbinsights.com/company/made2flow) |
-| Funding | *Unverified:* Apparel Impact Institute grant (Sep 2023, amount undisclosed). No equity round found. | [CB Insights](https://www.cbinsights.com/company/made2flow/financials) |
-| Sectors | Fashion brands and manufacturers; "20% of our current clients … operate in other sectors" (sectors not named). | Fashion for Good interview, 19 Feb 2025 |
-| Recognition | Just Style Excellence Awards 2025: Environmental Award, Supply Chain Decarbonisation category. | [Just Style](https://www.just-style.com/featured-company/2025-made2flow/) |
+Made2Flow is a sustainability technology company specialising in data-driven decarbonisation solutions for consumer goods businesses, with particular expertise in fashion and textiles.
 
-The site's main navigation runs: Solutions, For Brands, For Suppliers, About, Case Studies, Partners, Work With Us (homepage, accessed 2026-11-29).
+Its technology helps organisations collect and validate supply chain data, measure environmental impact, inform product and sourcing decisions, and develop targeted decarbonisation initiatives.
 
-## 2. What Made2Flow offers
+Made2Flow serves:
 
-The capability details below come from the solution pages as last reviewed (28 Nov 2026). On 29 Nov 2026 those pages didn't render for automated fetches, so check them in a browser before first external use.
+- **Brands and retailers:** Organisations seeking to understand and reduce environmental impacts across their products and supply chains.
+- **Manufacturers and suppliers:** Businesses seeking to measure their environmental performance, support customer data requirements and improve production processes.
 
-### Data gathering ([page](https://www.made2flow.com/data-gathering))
+Its capabilities connect four complementary activities:
 
-- Digital questionnaires in 10+ languages and 5+ channels, sent through suppliers' preferred channels, with reminders only when input is needed.
-- Validation that flags anomalies, fills gaps and adds secondary data. The CEO also describes validation by "AI-driven processes or third-party verifiers" (Fashion for Good interview).
-- Live tracking of questionnaire completion for brands and vendors.
-- Standardises data from spreadsheets, ERP, PLM and traceability platforms.
+1. **Gather:** Collect, standardise and validate supply chain data.
+2. **Measure:** Assess environmental impacts at product and facility level.
+3. **Plan:** Identify improvement opportunities and model potential interventions.
+4. **Act:** Develop reduction recommendations, coordinate stakeholders and track action plans.
+
+These activities are interconnected but do not necessarily represent a mandatory implementation sequence.
+
+## 2. Product capabilities and customer value
+
+### 2.1 Data Gathering
+
+**Purpose:** Establish a reliable foundation of environmental and supply chain data.
+
+**Customer challenge:** Supplier information is often fragmented, incomplete and distributed across different systems, languages and communication channels.
+
+**How it works:**
+
+- Personalised digital questionnaires in 10+ languages and 5+ communication channels, sent through each supplier's preferred channel. Suppliers need no onboarding or training to answer.
+- Reminders are sent only when input is needed.
 - Questionnaires can be customised and run by Made2Flow or by the brand.
+- Live tracking shows brands and vendors which questionnaires are complete.
+- Data from spreadsheets, ERP, PLM and traceability platforms is standardised into one format.
+- AI-supported validation flags anomalies, fills gaps and adds secondary data drawing on Made2Flow's proprietary facility database (published facility and supplier totals conflict; see `proof-and-metrics.md`, section 3).
 
-### Product level ([page](https://www.made2flow.com/product-level))
+**Customer value:** Lower barriers to supplier participation, reduce manual data collection and cleaning, reuse existing information and establish a more reliable basis for environmental assessments.
 
-- Product footprint (LCA), with Bills of Materials built from ERP output. In the bonprix pilot the LCA was "cradle to gate" and covered "the 16 categories of the Product Environmental Footprint (PEF)" (bonprix press release, 6 Jun 2024).
-- Digital Product Passports (DPPs) and French Textile Environmental Cost disclosure, supported by Bills of Processes.
-- EcoDesign and circularity: alternative design scenarios, preferred-material management, compatible with Product Circularity Data Sheet (PCDS) requirements.
-- Quantities allocation modelling: estimates how impact changes when order volumes shift between suppliers. Used for sourcing, merchandising and supplier workload planning up to Tier 3.
+### 2.2 Product Level
 
-### Supplier level ([page](https://www.made2flow.com/supplier-level))
+**Purpose:** Measure product environmental impacts and integrate sustainability considerations into design, sourcing and disclosure decisions.
 
-- Supplier benchmarking and ranking at process level, with facility-level impact hotspots.
-- Target setting aligned with SBTi, and intervention-budget modelling.
-- Personalised reduction recommendations for suppliers and sub-suppliers, aimed at low investment and lower energy costs.
-- Action plans created or imported at vendor and group level, and tracked on one platform shared by brands, suppliers, implementation partners, experts and financial institutions.
-- Supplier incentive programmes, role-based access, and a white-label option.
+#### Product Environmental Footprint (LCA)
 
-### Cost and payback ([homepage](https://www.made2flow.com/))
+- Product life cycle assessments within defined assessment boundaries.
+- Creation of Bills of Materials (BOMs) from existing ERP information.
+- Enrichment of product information with supplier and secondary data.
+- Identification of environmental impact hotspots.
 
-- Models intervention pathways and the cost of each tonne of emissions cut ("$ spend per GHG emissions reduction").
-- Recommends easy fixes with short payback. Describe payback as modelled per project. Don't quote the site's average-payback figure (see [proof-and-metrics.md](proof-and-metrics.md), Do Not Use).
+**Customer value:** Understand which materials, processes and life cycle stages contribute to product impact and identify opportunities for improvement.
 
-### Company level ([page](https://www.made2flow.com/company-level))
+#### Sustainability Reporting and Product Disclosures
 
-- The homepage links Company Level as a separate solution. When it was reviewed on 28 Nov 2026, the page repeated the Product Level content. Don't describe a separate company-level product until the page is checked again.
+- Support for Digital Product Passports (DPPs).
+- Support for French Textile Environmental Cost disclosures.
+- Bill of Processes (BOP) expertise to support detailed production information.
+- Data standardisation, validation and enrichment for product disclosures.
 
-### For manufacturers ([page](https://www.made2flow.com/for-suppliers))
+**Customer value:** Establish structured environmental product information that can support transparency, reporting and disclosure requirements.
 
-- Product LCA and EcoDesign, DPPs, facility footprint (automated Scope 1–2), custom targets with a chosen baseline year, and action plans.
-- Pitched as helping manufacturers become a trusted data provider to their brand clients. The homepage adds supplier benchmarking of environmental performance.
+#### EcoDesign and Circularity
 
-## 3. Limits: what not to claim
+- Comparison of alternative product design scenarios.
+- Recommendations relating to materials, transportation, packaging and circularity.
+- Automated preferred-material management.
+- Compatibility with Product Circularity Data Sheet (PCDS) requirements.
 
-- **"No onboarding or training"** refers to suppliers answering questionnaires. It doesn't mean brands need no setup.
-- **Validated is not the same as primary.** Data mixes primary and secondary sources, so state the mix for each project. Primary-data scores in the case studies are undefined; don't quote them.
-- **LCA scope varies by project.** The bonprix pilot was cradle to gate. Don't assume an LCA covers use and end of life.
-- **Integrations:** the site says Made2Flow works "with over 25 data gatekeepers" but names none. Infor PLM and Frontier.cool are named only in press coverage ([The Interline](https://www.theinterline.com/?p=14825)). Saitex's two-way API was built for that project ([case studies](https://www.made2flow.com/case-studies)). Don't list or promise specific connectors.
-- **Partners' work:** keep Made2Flow's platform separate from work delivered by partners (e.g. Aii, Bluwin, RESET Carbon).
-- **Security:** an ISO 27001 certificate badge appeared on the site at the 28 Nov review, and the [privacy policy](https://www.made2flow.com/privacy-policy) says the service is hosted in Germany. Confirm the certificate's scope before using either in copy.
-- **Known site errors:** the Saitex case lists "150+ identified materials for electronics" (apparently copied from Promocean). Country and supplier counts differ between pages and press (see [proof-and-metrics.md](proof-and-metrics.md)).
+**Customer value:** Evaluate environmental implications before committing to product development and material decisions.
 
-## 4. Pricing and offers
+#### Quantities Allocation Modelling
 
-Pricing isn't published (the /pricing URL refuses automated fetches; nothing on the homepage). No fees, packages, contract terms, trials or pilots are recorded. Use the demo CTA: "Request a demo with an expert." Don't offer a free audit, pilot or savings guarantee. bonprix calls its work a "joint pilot project", but that doesn't mean a standard pilot offer exists.
+- Model potential environmental improvements through alternative supplier quantity allocations.
+- Support decisions concerning nominated suppliers, merchandising and production allocation.
+- Support supplier workload planning extending to Tier 3.
 
-## 5. Open questions
+**Customer value:** Consider environmental impact alongside existing commercial and operational sourcing decisions.
 
-- Pricing, packaging and contract model.
-- Which parts are software, which are services (for example LCAs run by Made2Flow experts), and which are combined.
-- Brand-side implementation time and onboarding steps.
-- Which of the 25+ data gatekeepers are named integrations, and whether each is standard or set up per customer.
-- ISO 27001 certificate scope, access controls and data-sharing terms.
-- Who white label is offered to: partners, suppliers or both.
-- Official product names, and whether Company Level is now a separate product.
-- Founding year, registered office and funding, confirmed by the company.
+### 2.3 Supplier Level
+
+**Purpose:** Turn supplier environmental data into targeted decarbonisation plans.
+
+**Customer challenge:** Measuring supply chain emissions does not automatically reveal which facilities should be prioritised, which interventions are appropriate or how reduction budgets should be allocated.
+
+#### Supplier Assessment and Benchmarking
+
+- Assessment of supplier decarbonisation maturity and potential savings.
+- Process-level supplier comparisons.
+- Identification of facility-level environmental hotspots.
+- Normalisation of the brand's attributable share of supplier impact.
+- Supplier segmentation to determine appropriate next steps.
+- Discovery and assessment of existing supplier action plans.
+
+**Customer value:** Identify priority suppliers, facilities and production processes for environmental improvement.
+
+#### Target Setting and Intervention-Budget Modelling
+
+- Modelling of alternative decarbonisation pathways.
+- Development of personalised supplier reduction targets.
+- Science-based target setting aligned with SBTi, as described by Made2Flow.
+- Intervention-budget modelling.
+- Comparison of investment requirements against potential emissions reductions.
+- Supplier incentivisation programmes.
+
+**Customer value:** Prioritise interventions according to estimated environmental impact and financial feasibility, and support internal investment decisions.
+
+#### Personalised Impact Reduction Recommendations
+
+- AI-supported recommendations tailored to individual suppliers and sub-suppliers.
+- Recommendations informed by facility maturity, geography, production processes, machinery and access to funding.
+- Automated extraction of information from supplier documents.
+- Identification of lower-investment interventions and potential energy cost reductions.
+
+**Customer value:** Develop practical reduction initiatives that account for the individual circumstances of production facilities rather than relying on generic recommendations.
+
+#### Action Plans and Stakeholder Collaboration
+
+- Creation and import of action plans at vendor and group level.
+- Centralised action plan management and progress tracking.
+- Collaboration between brands, suppliers, experts, implementation partners and financial institutions.
+- Role-based access and external data sharing.
+- Customisable platform, including a white-label option.
+
+**Customer value:** Coordinate supplier decarbonisation initiatives, centralise relevant information and maintain visibility over implementation progress.
+
+### 2.4 Company Level
+
+Public company information describes organisational environmental measurement, Scope 3 decarbonisation and sustainability management. Published customer projects also demonstrate Scope 1–3 emissions calculations.
+
+However, the dedicated Company Level solution page currently duplicates Product Level content.
+
+Do not assume that customer-specific Scope 1–3 assessments represent a standard company-level software package. Detailed company-level functionality requires further confirmation.
+
+### 2.5 Solutions for Manufacturers and Suppliers
+
+**Purpose:** Help manufacturers understand their environmental performance and become reliable environmental data providers to brand customers.
+
+**Capabilities:**
+
+- Product LCAs and EcoDesign.
+- Environmental impact reduction recommendations.
+- Digital Product Passport solutions.
+- Product information enrichment and validation.
+- Facility footprint measurement, including automated Scope 1 and Scope 2 capabilities as described by Made2Flow.
+- Customised reduction targets and baseline-year selection.
+- Facility-specific decarbonisation roadmaps.
+- Creation and management of supplier action plans.
+
+**Customer value:** Support customer environmental information requirements, identify production improvement opportunities and strengthen collaboration with brand customers.
+
+## 3. Delivery model and integrations
+
+- **Software and services:** the platform comes with expert support. Questionnaires can be run by Made2Flow or by the brand. Some LCAs are run by Made2Flow. Where the software ends and the service begins is not documented.
+- **Users:** brands, suppliers and sub-suppliers, implementation partners, experts and financial institutions can share the platform, with role-based access.
+- **White label:** available. Who it is offered to is not stated.
+- **Integrations:** the site says Made2Flow works "with over 25 data gatekeepers" (ERP, PLM, traceability platforms) but names none. Press coverage names Infor PLM and Frontier.cool. Saitex's two-way API was built for that project. Treat connectors as confirmed per customer, not as standard.
+- **Partners:** implementation partners (e.g. Aii, Bluwin, RESET Carbon) deliver some work. Keep their services separate from Made2Flow's platform.
+- **Hosting and security:** the privacy policy says the service is hosted in Germany. The site shows an ISO 27001 badge (added November 2026); its scope is unconfirmed.
+- **Implementation time and onboarding steps for brands:** not published.
+
+## 4. Commercial offers and calls to action
+
+- **Pricing:** not published. No fees, packages, contract terms, trials or pilots are documented.
+- **Primary CTA:** "Request a demo with an expert." (website)
+- **Do not offer** a free audit, pilot, trial or savings guarantee. bonprix calls its work a "joint pilot project", but that doesn't mean a standard pilot offer exists.
+
+## 5. Product claim boundaries
+
+| Safe to say | Don't say |
+| --- | --- |
+| Suppliers can answer questionnaires without onboarding or training. | Brands need no setup or onboarding. |
+| Data is validated and gaps are filled with secondary data. | Data is fully primary, exact or 100% accurate. State the primary/secondary mix for each project. |
+| Product LCAs are scoped per project (e.g. cradle to gate for bonprix). | An LCA covers use and end of life, unless confirmed. |
+| Made2Flow compares estimated intervention costs with potential emissions reductions. | Customers will achieve a specific saving, return or payback. Label costs and reductions as estimated or modelled. |
+| Made2Flow works with 25+ data gatekeepers (ERP, PLM, traceability). | A named connector exists for the buyer's system. |
+| AI validates, standardises and recommends. | "AI-powered" on its own, without saying what the AI does. |
+| Supports DPP and French Textile Environmental Cost data. | Guarantees compliance with any regulation. |
+| Target setting aligned with science-based targets. | Targets are SBTi-validated or approved. |
+
+Also avoid: describing Company Level beyond what section 2.4 confirms, and quoting the site's headline counters or average-payback figure (see `proof-and-metrics.md`, section 3, Restricted and unverified claims).
+
+## 6. Key sources
+
+- [Made2Flow homepage](https://www.made2flow.com/)
+- [About Made2Flow](https://www.made2flow.com/about)
+- [Data Gathering](https://www.made2flow.com/data-gathering)
+- [Product Level](https://www.made2flow.com/product-level)
+- [Supplier Level](https://www.made2flow.com/supplier-level)
+- [Company Level](https://www.made2flow.com/company-level)
+- [Solutions for Manufacturers](https://www.made2flow.com/for-suppliers)
+- [Customer Case Studies](https://www.made2flow.com/case-studies)
+- [Privacy policy](https://www.made2flow.com/privacy-policy)
