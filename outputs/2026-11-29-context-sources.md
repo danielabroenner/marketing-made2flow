@@ -59,4 +59,7 @@
 - [Carbonfact](https://www.carbonfact.com/)
 - [Fairly Made](https://www.fairlymade.com/)
 - [Carbon Trail](https://carbontrail.net/)
+- [Carbon Trail Trust Center](https://carbontrail.net/trust-center/) (methodology assurance claim, checked 2026-11-29)
+- [BusinessCloud: ASUENE acquires Secaro, 24 July 2026](https://businesscloud.co.uk/news/global-swoop-for-uks-secaro-alongside-87m-deal/)
+- [Secaro](https://secaro.io/)
 - Full sourced research: `outputs/2026-11-29-competitor-brief-draft.md`

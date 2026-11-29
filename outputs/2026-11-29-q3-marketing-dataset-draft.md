@@ -8,10 +8,11 @@
 
 | Tab | Contents |
 | --- | --- |
-| Campaigns | 10 campaign records. Inputs in blue (spend to qualified opps). Contract value, pipeline and efficiency ratios are formulas. |
-| Channel summary | SUMIFS roll-up by channel: spend, leads, MQLs, opps, pipeline, cost per lead, cost per opp, lead-to-opp rate, pipeline per € and share of spend and pipeline. |
-| Assumptions | Contract value per ICP segment (changing one updates every pipeline figure), reporting rules and funnel definitions. |
-| Benchmark check | Each cost and rate compared with a published source, with the source link and verdict. |
+| Performance review | The Q3 review (`outputs/2026-11-29-q3-performance-review-draft.md`), with every figure as a formula over the other tabs. |
+| Campaigns | 10 campaign records. Inputs in blue (spend to qualified opps, staff hours). Contract value, pipeline, staff cost, fully loaded cost and efficiency ratios are formulas. |
+| Channel summary | SUMIFS roll-up by channel: spend, leads, MQLs, opps, pipeline, cost per lead and opp, lead-to-opp rate, share of spend and pipeline, and the same on a fully loaded basis (spend plus staff cost). |
+| Assumptions | Contract value per ICP segment, staff cost per hour, planned budget, the Q3 target (12 qualified opportunities, fictional), reporting rules and funnel definitions. Changing an input updates every figure that uses it. |
+| Benchmark check | Each cost, rate and the budget size compared with a published source, with links and a verdict. |
 
 ## Scope and rules
 
@@ -20,70 +21,82 @@
 - **Audience:** mostly the sustainability manager at mid-sized European fashion brands, plus larger brands, sourcing directors and manufacturers so the data includes comparisons between segments.
 - **Messaging pillars:** taken from `context/messaging-and-positioning.md`.
 - **Attribution:** first touch, one campaign per lead and opportunity.
-- **Spend:** EUR, excluding VAT and staff costs.
+- **Spend:** EUR, excluding VAT. Programme spend excludes staff; staff cost is shown separately and in the fully loaded figures.
+- **Staff cost:** fictional hours per campaign × €55 per hour. €55 is uplifted from Destatis's €48.96 per hour worked in information and communication (2020). Covers campaign work up to qualification only.
 - **Pipeline:** qualified opps × assumed first-year contract value. Unweighted. Made2Flow does not publish pricing, so the contract values (€15k manufacturers, €35k mid-sized, €50k mixed, €75k large) are fictional assumptions.
+
+## Budget size
+
+The programme budget is €19,800 for the quarter (€45,650 fully loaded). It was cut from €57,100 because that figure did not fit a company of Made2Flow's likely size:
+
+- SaaS Capital's 2026 survey of 1,000+ private B2B SaaS companies puts median marketing spend at 8% of ARR: 5% for bootstrapped companies, 10% for equity-backed ones.
+- PitchBook lists Made2Flow with 18 employees, and Tracxn lists no funding rounds (both third-party, unverified).
+- €45,650 a quarter fully loaded is €182,600 a year. At 8% of ARR, that implies ARR of about €2.3M. Made2Flow's ARR is not public, so this is a sense check, not a fact.
+
+To fit the budget, the trade fair stand (€18,000) was replaced with a conference visit (€3,000), and paid LinkedIn was roughly halved.
 
 ## Funnel definitions
 
 | Term | Definition |
 | --- | --- |
-| Lead | Contact who shared details: lead form, download, webinar registration, badge scan or positive email reply. |
+| Lead | Contact who shared details: lead form, download, webinar registration, meeting booked or positive email reply. |
 | MQL | Lead that fits the ICP and has shown intent (demo request or repeated engagement). |
 | Qualified opportunity | Accepted by sales after discovery: confirmed need, project owner, decision within 12 months. |
 | Estimated pipeline | Qualified opps × assumed contract value for the segment. |
 
 ## Raw inputs
 
-| ID | Campaign | Channel | Persona | Segment | Dates | Spend (€) | Reach | Engagement | Leads | MQLs | Opps |
-| --- | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| LI-01 | Supplier data without the chasing | LinkedIn | Sustainability Manager | Mid-sized | 1 Jul–30 Sep | 9,500 | 210,000 | 945 | 50 | 18 | 3 |
-| LI-02 | Which supplier improvements to fund first | LinkedIn | Head of Sustainability | Large | 18 Aug–30 Sep | 11,000 | 165,000 | 990 | 38 | 17 | 4 |
-| LI-03 | Answer brand data requests once | LinkedIn | Manufacturer Sustainability Lead | Manufacturers | 14 Jul–15 Sep | 4,200 | 98,000 | 441 | 28 | 6 | 1 |
-| LI-04 | From hotspot to action plan (organic) | LinkedIn | Sustainability Manager | Mid-sized | 1 Jul–30 Sep | 1,500 | 120,000 | 1,800 | 14 | 7 | 2 |
-| EM-01 | Supplier data foundation outbound | Email | Sustainability Manager | Mid-sized | 7 Jul–26 Sep | 1,200 | 1,200 | 42 | 20 | 12 | 3 |
-| EM-02 | Sourcing with impact data outbound | Email | Sourcing / Procurement Director | Large | 1–30 Sep | 800 | 800 | 28 | 12 | 6 | 2 |
-| EM-03 | DPP readiness nurture | Email | Sustainability Manager | Mid-sized | 15 Jul–30 Sep | 900 | 3,400 | 310 | 45 | 11 | 2 |
-| EV-01 | Webinar: where Tier 2 averages fall short | Events & webinars | Sustainability Manager | Mixed | 9 Jul | 3,500 | 210 | 96 | 120 | 26 | 3 |
-| EV-02 | European textiles trade fair stand | Events & webinars | Head of Sustainability | Mixed | 22–24 Sep | 18,000 | 600 | 210 | 140 | 19 | 3 |
-| EV-03 | Heads of Sustainability roundtable | Events & webinars | Head of Sustainability | Large | 10 Sep | 6,500 | 60 | 14 | 14 | 11 | 3 |
+| ID | Campaign | Channel | Persona | Segment | Dates | Spend (€) | Reach | Engagement | Leads | MQLs | Opps | Staff hours |
+| --- | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| LI-01 | Supplier data without the chasing | LinkedIn | Sustainability Manager | Mid-sized | 1 Jul–30 Sep | 4,500 | 100,000 | 450 | 24 | 9 | 1 | 30 |
+| LI-02 | Which supplier improvements to fund first | LinkedIn | Head of Sustainability / CSO | Large | 18 Aug–30 Sep | 5,000 | 75,000 | 450 | 17 | 7 | 1 | 35 |
+| LI-03 | Answer brand data requests once | LinkedIn | Manufacturer Sustainability Lead | Manufacturers | 14 Jul–15 Sep | 1,500 | 35,000 | 158 | 10 | 2 | 0 | 20 |
+| LI-04 | From hotspot to action plan (organic) | LinkedIn | Sustainability Manager | Mid-sized | 1 Jul–30 Sep | 500 | 120,000 | 1,800 | 14 | 5 | 1 | 65 |
+| EM-01 | Supplier data foundation outbound | Email | Sustainability Manager | Mid-sized | 7 Jul–26 Sep | 600 | 1,200 | 42 | 20 | 10 | 2 | 80 |
+| EM-02 | Sourcing with impact data outbound | Email | Sourcing / Procurement Director | Large | 1–30 Sep | 400 | 800 | 28 | 12 | 5 | 1 | 40 |
+| EM-03 | DPP readiness nurture | Email | Sustainability Manager | Mid-sized | 15 Jul–30 Sep | 300 | 3,400 | 310 | 45 | 8 | 1 | 30 |
+| EV-01 | Webinar: where Tier 2 averages fall short | Events & webinars | Sustainability Manager | Mixed | 9 Jul | 1,500 | 150 | 70 | 85 | 15 | 1 | 40 |
+| EV-02 | European sustainable apparel conference (visit) | Events & webinars | Head of Sustainability / CSO | Mixed | 22–24 Sep | 3,000 | 120 | 18 | 18 | 8 | 1 | 80 |
+| EV-03 | Heads of Sustainability roundtable (co-hosted) | Events & webinars | Head of Sustainability / CSO | Large | 10 Sep | 2,500 | 40 | 10 | 10 | 7 | 1 | 50 |
 
 Reach and engagement mean different things in each channel (see the Assumptions tab), so don't compare them across channels. For outbound email, engagement is replies, not clicks.
 
 ## Channel totals (calculated in the sheet)
 
-| Channel | Spend | Leads | Opps | Est. pipeline | Cost per opp | Lead to opp | Pipeline per € |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| LinkedIn | €26,200 | 130 | 10 | €490,000 | €2,620 | 7.7% | 18.7x |
-| Email | €2,900 | 77 | 7 | €325,000 | €414 | 9.1% | 112.1x |
-| Events & webinars | €28,000 | 274 | 9 | €525,000 | €3,111 | 3.3% | 18.8x |
-| **Total** | **€57,100** | **481** | **26** | **€1,340,000** | **€2,196** | **5.4%** | **23.5x** |
+| Channel | Spend | Staff cost | Fully loaded | Leads | Opps | Est. pipeline | Fully loaded cost per opp | Pipeline per €, fully loaded |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| LinkedIn | €11,500 | €8,250 | €19,750 | 65 | 3 | €145,000 | €6,583 | 7.3x |
+| Email | €1,300 | €8,250 | €9,550 | 77 | 4 | €180,000 | €2,388 | 18.8x |
+| Events & webinars | €7,000 | €9,350 | €16,350 | 113 | 3 | €175,000 | €5,450 | 10.7x |
+| **Total** | **€19,800** | **€25,850** | **€45,650** | **255** | **10** | **€500,000** | **€4,565** | **11.0x** |
+
+On programme spend alone, email shows 138.5x pipeline per €. Fully loaded, it falls to 18.8x, because outbound and nurture are mostly staff time. This is the main reason to judge channels on the fully loaded figures.
 
 ## Benchmark check (29 November 2026)
 
 Full table with source links: Benchmark check tab in the sheet. Most sources are vendor or agency sites built on their own client data, so read them as ranges.
 
-| Item | Result | Change made |
-| --- | --- | --- |
-| LinkedIn CPM (€43–67) | In range ($40–60 usual; €74 Western Europe median) | None |
-| LinkedIn CTR (0.65–0.70%) | Too high (benchmark 0.42–0.50%) | LI-01 and LI-03 clicks cut to 0.45% CTR |
-| LinkedIn cost per lead (€102–289) | LI-03 below every benchmark (Europe €120–207) | LI-01 leads 62→50, LI-03 41→28 |
-| Cold email reply rate | 3.5%, in range (3.4–5.8%) | Outbound engagement now replies, not clicks |
-| Positive replies (2.6%) | Optimistic (about 2%, weak source) | EM-01 leads 31→20, opps 4→3 |
-| Outbound tooling (€5,000) | Too high (Apollo $49–119 per seat per month) | Cut to €2,000 |
-| Trade fair (€18,000) | Upper end (20 m² stand €10–14.5k net) | Kept: includes travel and materials |
-| Contract values (€15–75k) | No fashion competitor publishes prices; Watershed median $70k (Vendr) | None. €75k plausible as upper value only |
-| Pipeline per € (23.5x) | No reliable benchmark; dataset excludes staff | None. Flagged as optimistic |
-| Webinar, roundtable, total budget | Not checked; Tracxn lists no funding rounds for Made2Flow | None. Flagged |
-
-Side effect: with realistic tool costs, email shows 112x pipeline per €. That is what happens when staff time is left out, which is the main reason to add a staff-cost line.
+| Item | Result |
+| --- | --- |
+| LinkedIn CPM (€43–67) | In range ($40–60 usual; €74 Western Europe median) |
+| LinkedIn CTR (0.45% LI-01 and LI-03; 0.60% LI-02) | LI-01 and LI-03 corrected to the 0.42–0.50% single-image benchmark. LI-02 kept at 0.60% because thought-leader ads count all clicks |
+| LinkedIn cost per lead (now €150–294) | Upper end: LI-02 (€294) is above the European range (€120–207) but below the $343 demo-request median |
+| Cold email reply rate (3.5%) | In range (3.4–5.8%); positive replies lowered to 1.7% |
+| Outbound tooling (€1,000) | Consistent with Apollo at $49–119 per seat per month |
+| Trade fair stand | Removed: a 20 m² stand costs about €10,000–14,500 net |
+| Conference visit (€3,000) | Tickets €895–2,195 per person; travel not checked |
+| Staff cost (€55 per hour) | Uplifted from Destatis €48.96 (ICT, 2020) |
+| Budget size | Fits SaaS Capital's 8% of ARR at about €2.3M ARR (sense check) |
+| Contract values (€15–75k) | No fashion competitor publishes prices; Watershed median $70k (Vendr) as a proxy |
+| Webinar and roundtable costs | Not checked |
 
 ## Patterns built into the data on purpose (internal note)
 
 The data is fictional, so these are things the measurement demo can show, not findings:
 
-- **Lead volume and lead quality point in different directions.** Events and webinars produce the most leads (274) but have the lowest lead-to-opp rate (3.3%). The trade fair alone costs €6,000 per opp.
-- **Cheap channels look very efficient but can't grow much.** Outbound email and nurture have the lowest cost per opp, but they rely on a limited contact list and existing database.
-- **Spend excludes staff time.** Email and the roundtable look cheaper than they are, because they take a lot of sales and founder time.
+- **Lead volume and lead quality point in different directions.** Events and webinars produce the most leads (113) but the lowest lead-to-opp rate (2.7%). The webinar alone brings 85 leads and one opportunity.
+- **Programme spend flatters staff-heavy channels.** Email looks almost free on spend alone; fully loaded, it is still the most efficient channel but by a far smaller margin.
+- **Paid LinkedIn is the most expensive route to an opportunity** (€6,583 fully loaded), and the manufacturer campaign produced none.
 - **Timing affects the results.** EM-02, EV-02 and EV-03 ran in September, so their opportunities may not have shown up by the 31 October cut-off.
-- **Lead definitions differ by channel** (form fill compared with email reply), which pushes towards MQL and opportunity as the metrics to compare channels on.
+- **Small numbers.** With 10 opportunities in the quarter, one deal more or less changes a campaign's result completely. Channel decisions need more than one quarter of data.
 - **Contract value is the biggest assumption.** Large-brand campaigns look strong mainly because of the €75k assumption. Changing it on the Assumptions tab shows how much of the pipeline depends on it.

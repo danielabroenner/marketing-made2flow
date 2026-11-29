@@ -63,7 +63,7 @@ Campaign themes (for example Scope 3.1 reporting) are time-bound angles, not pil
 
 Write for one reader per asset. Address brands or manufacturers, never both in the same piece.
 
-**Default reader** when the brief does not name one: a sustainability manager at a mid-sized European fashion brand. They are usually the champion and daily user, but need approval from a manager or director for spend.
+**Default reader** when the brief does not name one: a sustainability manager at a mid-sized European fashion brand. They are usually the champion and daily user. Who approves spend varies, so do not assume a manager or director signs off.
 
 Adapt the emphasis according to the reader:
 

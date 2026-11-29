@@ -115,7 +115,7 @@ The following are working differentiation hypotheses based on publicly documente
 
 **Connecting environmental measurement with supplier-level decarbonisation planning.**
 
-Made2Flow connects environmental data with process-level supplier benchmarking, intervention-budget modelling, personalised reduction recommendations and multi-stakeholder action plan management.
+Made2Flow connects environmental data with process-level supplier benchmarking, intervention-budget modelling, personalised reduction recommendations and supplier action plans managed and tracked with suppliers and other stakeholders.
 
 Potential customer value: help sustainability teams determine not only where environmental impact occurs, but which interventions to prioritise, what they could cost and how to coordinate action across their supply chains.
 

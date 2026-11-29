@@ -30,7 +30,9 @@ Shared home for Made2Flow's marketing: company and product knowledge, audience a
 | --- | --- | --- |
 | Competitor brief | `outputs/2026-11-29-competitor-brief-draft.md` | Draft |
 | Campaign: LinkedIn post and email | `outputs/2026-11-29-supplier-prioritisation-linkedin-email-draft.md` | Draft |
-| Measurement demonstration | `outputs/2026-11-29-measurement-demo-draft.md` (fictional data in `outputs/2026-11-29-measurement-demo-fictional-data.csv`) | Draft |
+| Measurement demo, part A: dataset | `outputs/2026-11-29-q3-marketing-dataset-draft.md` (master copy in Google Sheets) | Draft, fictional data |
+| Measurement demo, part A: performance review | `outputs/2026-11-29-q3-performance-review-draft.md` | Draft, fictional data |
+| Measurement demo, part B: Google Sheets connection | `outputs/2026-11-29-mcp-connection-draft.md` | Draft |
 
 ## Ground rules
 
@@ -42,6 +44,7 @@ Shared home for Made2Flow's marketing: company and product knowledge, audience a
 ## Setup
 
 - **Firecrawl:** the launcher script reads `FIRECRAWL_API_KEY` from your environment, or from the gitignored `.claude/settings.local.json`. No key is stored in the repo.
+- **Google Sheets:** the measurement dataset is read and written through the claude.ai Google Sheets connector. Nothing to set up in this repo.
 - **Humanizer plugin** (`humanizer:humanizer`, [blader/humanizer](https://github.com/blader/humanizer)): used by the `brand-content` skill. If it is not installed, the skill does a manual pass and says so.
 
 ## Status

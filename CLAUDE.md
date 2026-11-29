@@ -52,7 +52,7 @@ Do not assume that proposed positioning or research-based hypotheses represent a
 
 - Use the `competitive-researcher` agent for competitive intelligence.
 - Use the `brand-content` skill for external marketing content. It holds the brand voice, writing and channel rules.
-- Use the Firecrawl MCP connection for web research. No analytics or CRM connection is configured yet: performance analysis uses data the user supplies, labelled as live or fictional.
+- Use the Firecrawl MCP connection for web research. No analytics or CRM connection is configured yet: performance analysis uses data the user supplies, labelled as live or fictional. The Google Sheets connector holds the fictional Q3 measurement dataset.
 
 If a workflow or tool is unavailable, report the limitation.
 
@@ -77,4 +77,4 @@ Do not publish content, send communications or modify external data without expl
 
 ## Research
 
-Prefer original sources. Add reusable findings to the matching `context/` file as knowledge, with no inline links or access dates; list the main sources once in the file's closing Key sources section. Keep detailed citations and one-off research in `outputs/`.
+Prefer original sources. Add reusable findings to the matching `context/` file as knowledge, with no inline links or access dates; list source links in `outputs/2026-11-29-context-sources.md`, which each file's closing Key sources section points to. Keep detailed citations and one-off research in `outputs/`.
