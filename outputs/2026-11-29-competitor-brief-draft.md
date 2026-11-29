@@ -36,10 +36,12 @@ Secaro (formerly Manufacture 2030, acquired by ASUENE in July 2026: *Third-party
 | Pricing | Modular, not published | By module and product references, not published | Basic, Pro, Enterprise, not published; scenario modelling Enterprise only ([pricing](https://carbontrail.net/pricing/)) |
 | Lists Made2Flow | Yes, under Traceability, among "58+" integrations ([integrations](https://www.carbonfact.com/integrations), 2026-11-29) | Integrations not public | Yes, under "Supplier Data" ([integrations](https://carbontrail.net/data-integrations/), 2026-11-29) |
 
-**Recent moves that matter commercially**
+**Recent moves that matter commercially** (full 90-day scan: `outputs/2026-11-29-competitor-news-radar-draft.md`)
 
 - **Carbonfact acquired Vaayu**, announced 28 May 2026; terms not public ([blog](https://www.carbonfact.com/blog/carbonfact-acquires-vaayu), 2026-11-28).
-- **Carbonfact builds the footwear datasets for Footprints Unpacked** with On and Fashion for Good (26 Nov 2026); no licence named (*Third-party*, [On release](https://press.on-running.com/on-partners-with-fashion-for-good-and-carbonfact-to-tackle-footwears-environmental-data-gap)).- **Fairly Made** joined the Aura Consortium for DPPs, 18 Nov 2026; Another Tomorrow first, rollout by year end (*Third-party*, [WWD via Yahoo](https://sg.finance.yahoo.com/news/aura-consortium-fairly-made-join-060000347.html)). Control Union certificate data connects from 2027 (*Third-party*, [Control Union](https://www.controlunion.com/insight/control-union-partners-with-fairly-made-to-strengthen-textile-traceability-and-transparency/), 2026-11-28).- **Carbon Trail** runs a public Regulations Tracker: 34 records, 7 jurisdictions ([tracker](https://carbontrail.net/textile-laws-regulations-tracker/), unchanged 2026-11-29). No blog product updates since August 2025 ([blog](https://carbontrail.net/blog/)).
+- **Carbonfact builds the footwear datasets for Footprints Unpacked** with On and Fashion for Good (26 Nov 2026); no licence named (*Third-party*, [On release](https://press.on-running.com/on-partners-with-fashion-for-good-and-carbonfact-to-tackle-footwears-environmental-data-gap)).
+- **Fairly Made** joined the Aura Consortium for DPPs, 18 Nov 2026; Another Tomorrow first, rollout by year end (*Third-party*, [WWD via Yahoo](https://sg.finance.yahoo.com/news/aura-consortium-fairly-made-join-060000347.html)). Control Union certificate data connects from 2027 (*Third-party*, [Control Union](https://www.controlunion.com/insight/control-union-partners-with-fairly-made-to-strengthen-textile-traceability-and-transparency/), published 7 Oct 2026).
+- **Carbon Trail** runs a public Regulations Tracker: 34 records, 7 jurisdictions ([tracker](https://carbontrail.net/textile-laws-regulations-tracker/), unchanged 2026-11-29). No blog product updates since August 2025 ([blog](https://carbontrail.net/blog/)).
 - **Carbon Trail states** its "methodology has been independently assured against the GHG Protocol, PEFCR Apparel & Footwear and ISO 14067". No assurer or date is named ([Trust Center](https://carbontrail.net/trust-center/), 2026-11-29).
 
 ### Threat for our ICP (*Our view*, hypothesis)
@@ -115,7 +117,7 @@ The two-sided solution hypothesis stays **Investigate**: Carbonfact (framas) and
 
 **Limitations**
 
-- No independent reviews or LinkedIn content read.
+- No independent reviews read. LinkedIn content is a placeholder: no monitoring tool connected yet (see the news radar).
 - Gating was judged from page text; no forms submitted. Several assets show no date.
 
 **Open questions**
