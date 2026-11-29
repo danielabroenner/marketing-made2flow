@@ -18,27 +18,29 @@ These editorial guidelines are proposed standards based on existing company comm
 
 ## 1. Context
 
-This skill holds editorial rules, not facts. Consult the relevant sections of:
+This skill holds the brand voice and editorial rules, not facts. Consult the relevant sections of:
 
 | You need | Read |
 | --- | --- |
-| Positioning, core message, pillars, voice, objection handling | `context/messaging-and-positioning.md` |
+| Positioning, core message, pillars, claim guardrails, objection handling | `context/messaging-and-positioning.md` |
 | Audience needs, motivations, challenges and buying triggers | `context/icp-and-personas.md` |
 | Documented product capabilities and the CTA | `context/product-and-offers.md` |
 | Customer evidence and claim restrictions | `context/proof-and-metrics.md` (the only source for customer figures) |
-| Competitive angles | `context/competitors.md` (**not currently in the workspace**: make no competitor comparisons until it exists, and report the gap) |
+| Competitive angles | `context/competitors.md` (to sharpen messaging; never name competitors in copy) |
 
 Follow `CLAUDE.md` and the specific content brief. If this skill and a context file disagree, the context file wins: follow it and flag the conflict. Do not invent information when context is missing.
 
 ## 2. Brand voice
 
+This is the single home for Made2Flow's brand voice. Made2Flow's public communication is active, practical and solution-oriented; the traits below build on it.
+
 Made2Flow should sound:
 
 - **Expert, not academic:** Explain complex environmental topics accurately and simply.
-- **Practical, not idealistic:** Focus on decisions, workflows and achievable improvements.
+- **Practical, not idealistic:** Focus on decisions, workflows, operational constraints and achievable next steps.
 - **Confident, not exaggerated:** Make specific, substantiated claims.
-- **Collaborative, not accusatory:** Treat suppliers as partners rather than obstacles.
-- **Commercially aware:** Connect environmental priorities with operational and financial considerations.
+- **Collaborative, not accusatory:** Treat brands and suppliers as partners rather than obstacles.
+- **Commercially aware, not purely environmental:** Connect environmental priorities with investment, sourcing and operational considerations.
 - **Human, not corporate:** Write naturally, without jargon or unnecessary formality.
 
 Adjust the tone to the audience and channel without changing the underlying brand voice.
@@ -86,12 +88,12 @@ Use the ICP context to select relevant pain points. Do not assume every person i
 - Explain technical terms and acronyms on first use, for example life cycle assessment (LCA), Digital Product Passport (DPP), Bill of Processes (BOP).
 - Be specific: name the scope (1, 2, 3), supplier tier, impact type and unit where relevant.
 - Say what the AI does ("validates and standardises supplier data"), never "AI-powered" on its own.
-- Prefer specific examples to abstract statements. Use the fashion value chain (collections, materials, mills, dyeing and finishing, sourcing) rather than generic sustainability challenges.
+- Prefer specific examples to abstract statements. Use the fashion value chain (collections, materials, mills, dyeing and finishing, sourcing) rather than generic sustainability challenges. Adapt the examples when writing for businesses outside fashion and textiles.
+- Use numbers when they add substance, not to attract attention.
 - Avoid em dashes, excessive adjectives and rhetorical filler.
 - Avoid formulaic AI writing, including repetitive contrasts, forced rhetorical questions and exaggerated hooks.
 - Avoid generic sustainability language such as "a greener future", "revolutionising sustainability" or "unlocking impact".
-- Do not use standalone environmental claims such as "eco-friendly", "green", "sustainable", "carbon neutral" or "climate positive". Generic environmental claims to consumers are restricted under the EU Empowering Consumers Directive (2024/825); verify the current rules before referencing it.
-- Do not use terms such as "industry-leading", "unique", "seamless" or "best-in-class" without evidence.
+- Follow the claim guardrails in `context/messaging-and-positioning.md`, section 3 (green claims, superiority terms, guarantees).
 - Use "suppliers" or "production partners" respectfully.
 - Avoid fear-based regulatory messaging. Cite regulations precisely and verify their current scope, thresholds and deadlines before use.
 - Label estimated, modelled or secondary data as such.
@@ -102,27 +104,23 @@ These are proposed editorial examples, not published Made2Flow copy.
 
 | Avoid | Prefer |
 | --- | --- |
-| Unlock actionable sustainability insights. | Identify which suppliers and production processes to prioritise. |
-| Revolutionise your sustainability journey. | Use environmental data to inform product and sourcing decisions. |
+| Revolutionise your sustainability journey. | Identify where environmental improvements could make the greatest difference. |
+| Unlock the power of AI-driven sustainability. | Identify inconsistencies in supplier data before using it for environmental assessments. |
 | Empower suppliers to drive meaningful change. | Give suppliers recommendations tailored to their production processes. |
 | Ensure seamless regulatory compliance. | Prepare the environmental data needed for applicable disclosures. |
 | Maximise your sustainability ROI. | Compare estimated intervention costs and potential emissions reductions. |
+| Take control of your environmental footprint. | Understand which materials, processes and suppliers contribute most to your footprint. |
 
 For longer before-and-after rewrites, see `references/examples.md`.
 
 ## 6. Evidence rules
 
-`context/proof-and-metrics.md` sets the full rules. When writing, the ones most often broken are:
+`context/proof-and-metrics.md`, section 1, sets the evidence rules and `context/product-and-offers.md`, section 5, the product claim boundaries. The traps most common in copy:
 
-- Copy each figure exactly, with its customer, unit and scope. Never add figures together or move them between customers.
 - Present project outputs as outputs. No published case shows achieved emissions reductions, savings or financial returns, so do not imply them.
-- A customer target is not a result.
-- Keep undisclosed customers anonymous, using their published descriptor.
-- Never use anything in the file's restricted and unverified claims section.
+- Never use anything in proof's restricted and unverified claims section.
 - No approved customer quotes exist. Do not write or paraphrase one.
-- Partnerships, awards and investors are credibility signals, not proof of product effectiveness.
 - The strongest brand case (the global retail leader) is much larger than a mid-sized brand. Do not present it as a mid-sized result.
-- Describe only capabilities documented in `context/product-and-offers.md`. Do not invent integrations, pricing, pilots or other offers.
 
 ## 7. Channel guidelines
 

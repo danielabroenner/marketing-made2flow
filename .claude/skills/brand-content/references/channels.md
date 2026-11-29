@@ -181,7 +181,7 @@ Hi {first_name},
 
 - **Web or landing copy:** the headline states the outcome; the sub-head names the reader. One section per pillar used. Place proof next to the claim it supports. "Made 2 ..." wordplay at most once, in a headline.
 - **Newsletter:** one lead story built on one insight, then short supporting items. Do not reference a newsletter as a live channel until the user confirms it exists.
-- **Battlecard or sales enablement:** use the objection framework in `context/messaging-and-positioning.md` section 6 (acknowledge, understand, explain the capability, suggest a next step). Competitor claims come only from `context/competitors.md`; if that file is missing, leave competitor sections as marked gaps.
+- **Battlecard or sales enablement:** use the objection framework in `context/messaging-and-positioning.md`, section 5 (acknowledge, understand, explain the capability, suggest a next step). Competitor claims come only from `context/competitors.md`, are internal, and need legal review before any outward use.
 - **Case-study summary:** customer challenge, Made2Flow's contribution, reported outputs and the evidence boundary, all from `context/proof-and-metrics.md`. No invented quotes.
 
 To add a channel, use the same parts: job, reader mindset, tone shift, structure, length, formatting, avoid, skeleton. Mark it proposed until there is data.
