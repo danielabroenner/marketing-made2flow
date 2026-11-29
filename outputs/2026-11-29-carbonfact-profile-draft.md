@@ -8,9 +8,9 @@ Carbonfact was founded in Paris in 2021 and says it has "raised $17 million" ([a
 
 ## 1. Key findings
 
-- **Carbonfact is in use at mid-market fashion companies.** G2's filters for its [16 reviews](https://www.g2.com/products/carbonfact/reviews) count 12 mid-market, 12 European and 11 apparel and fashion. Of the 10 I read, 8 were mid-market. Reviewers praise usability, support and product LCA. Reviews show use, not a choice over alternatives.
+- **Carbonfact is in use at mid-market fashion companies.** G2's filters for its [16 reviews](https://www.g2.com/products/carbonfact/reviews) count 12 mid-market, 12 European and 11 apparel and fashion. Reviewers praise usability, support and product LCA. Reviews show use, not a choice over alternatives.
 - **Its free [Suppliers Network](https://www.carbonfact.com/suppliers-network) weakens our supplier-friendly data message.** Factories "submit their data once and share it with everyone they work with".
-- **Other tools also plan supplier improvements.** Carbonfact offers targets, roadmaps and supplier what-if scenarios ([Decarbonization](https://www.carbonfact.com/decarbonization)). Carbon Trail's [MACC](https://carbontrail.net/decarbonisation/) (marginal abatement cost curve) shows cost per tCO2e (earlier review). Lead with the buyer's need to justify supplier investment, not with cost estimates as a distinction.
+- **Other tools also plan supplier improvements.** Carbonfact offers targets, roadmaps and supplier what-if scenarios ([Decarbonization](https://www.carbonfact.com/decarbonization)). Carbon Trail's [cost curve](https://carbontrail.net/decarbonisation/) shows cost per tCO2e (earlier review). Lead with the buyer's need to justify supplier investment, not with cost estimates.
 
 ## 2. Summary
 
@@ -29,7 +29,7 @@ Carbonfact was founded in Paris in 2021 and says it has "raised $17 million" ([a
 ## 4. What buyers struggle with and how Carbonfact responds
 
 - **Our footprint is built on industry averages, not our own products.** Independent G2 evidence: a mid-market sustainability manager (June 2025) recalled "a time-consuming mix of assumptions, spreadsheets, and guesswork". Carbonfact offers product LCA at scale; its customers' primary-data share is unknown.
-- **Getting product data from our other systems is messy.** Independent G2 evidence, but only two reviews. One found data from other platforms "tricky" to use (February 2026). The other had to build its own input file (October 2025). Carbonfact says it imports data in any format.
+- **Getting product data from our other systems is messy.** Independent G2 evidence (two reviews only). One found data from other platforms "tricky" to use (February 2026). The other had to build its own input file (October 2025). Carbonfact says it imports data in any format.
 - **We can see our hotspots but not which supplier improvements to prioritise.** Independent G2 evidence: a CSR officer (February 2026) wanted "the most effective ways to decarbonize". McKinsey's [Tier 2 research](https://www.mckinsey.com/industries/retail/our-insights/sustainable-style-how-fashion-can-reduce-tier-2-emissions) (2025, earlier review) finds industry-average data too coarse for judging specific interventions. Carbonfact offers scenarios, roadmaps and expert services.
 
 ## 5. Opportunities for Made2Flow
@@ -38,13 +38,13 @@ Carbonfact was founded in Paris in 2021 and says it has "raised $17 million" ([a
 
 **Why it matters:** Managers must justify which supplier improvements to fund. Made2Flow compares estimated intervention costs with potential reductions, at process level, and tracks action plans with suppliers. Carbon Trail also shows cost per tCO2e.
 
-**Marketing action:** Create a walkthrough comparing improvements at one dye house, showing how process data and estimated costs shape the choice. Label all figures illustrative. Test whether it generates demo requests or meetings from ICP sustainability managers.
+**Marketing action:** Create a walkthrough comparing improvements at one dye house, showing how process data and estimated costs shape the choice. Label all figures illustrative. Count demo requests or meetings from ICP sustainability managers.
 
 **Validate:** Carbonfact's cost support is not described publicly.
 
 ### Help sustainability managers get usable data without extra supplier work
 
-**Why it matters:** Messy data stalls measurement. Made2Flow builds bills of materials from ERP data and standardises spreadsheet, ERP and PLM data. Suppliers answer questionnaires in 10+ languages without onboarding. Carbonfact's network also lowers supplier effort.
+**Why it matters:** Messy data stalls measurement. Made2Flow builds bills of materials from ERP data and standardises spreadsheet, ERP and PLM data. Carbonfact's network also lowers supplier effort.
 
 **Marketing action:** Use this as a supporting campaign message, not a contrast. Show what suppliers see and how labelled secondary data fills gaps.
 
@@ -52,7 +52,7 @@ Carbonfact was founded in Paris in 2021 and says it has "raised $17 million" ([a
 
 ## 6. Sources and limitations
 
-- G2: page 1 only (10 of 16). G2 excludes one, a business partner's, from scores; whether its filters count it is unclear.
+- G2: only page 1 read (10 of 16). One partner review is excluded from scores, perhaps not from filters.
 - Network size conflicts: 1,000+ facilities against 7,000+ factories (homepage).
 - Carbonfact lists Made2Flow as an [integration](https://www.carbonfact.com/integrations) (earlier review); relationship unconfirmed.
 - Open question: will Vaayu customers re-evaluate while migrating (hypothesis)?
