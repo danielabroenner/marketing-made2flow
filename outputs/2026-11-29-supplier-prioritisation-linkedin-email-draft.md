@@ -46,70 +46,26 @@ Is deciding which suppliers to fund part of your plan for next year? A one-line 
 
 ## Internal note (not for publication)
 
-### Persona pain point and trigger (`context/icp-and-personas.md`)
+**Pain point and trigger** (`context/icp-and-personas.md`)
+- Sustainability Manager challenge: "Difficulty translating environmental measurement into practical recommendations." Used in the hook.
+- Industry pain points: "Difficulty prioritising facilities, processes and reduction opportunities" and "Difficulty justifying environmental investments." Used in the dye-house choice and the budget case.
+- Buying trigger: "Budget allocation for environmental initiatives." Used in the subject line and both CTAs.
 
-| Source | Listed item (quoted) | Where it appears in the copy |
-| --- | --- | --- |
-| Sustainability Manager challenge (section 4) | "Difficulty translating environmental measurement into practical recommendations." | Hook in both assets: the footprint shows a hotspot but not what to do about it. |
-| Measurement-to-action gap (section 5) | "Difficulty prioritising facilities, processes and reduction opportunities." | "Which dye house to start with" (post); "which mill or dye house to fund first" (email). |
-| Commercial and financial challenges (section 5) | "Difficulty justifying environmental investments." | Budget case for the director (post); "a prioritised case to take for budget approval" (email). |
-| Buying trigger: Financial (section 6) | "Budget allocation for environmental initiatives." | Email subject; "next year's" plan in both CTAs. |
+**Message choice.** The brief's message is narrowed to which improvements to fund first. Competitors also talk about prioritising by impact, so the cost comparison and supplier action plans make the message more distinctive. No competitor is named.
 
-**Persona fit.** The Sustainability Manager's "Relevant value" in the persona file now includes "prioritisation of supplier facilities and interventions to support budget requests", so the pillar fits the reader. The reasoning is that the manager builds the budget case and the Head of Sustainability approves it. The skill's audience table still lists "prioritisation" as an emphasis for the Head of Sustainability, which is consistent with this: the Head weighs priorities, and the manager prepares them. The trigger is a signal, not proof of purchase intent.
+**Evidence** (`context/proof-and-metrics.md`). Global retailer figures only: 200+ facilities discovered, 90 new action plans, 40 existing ones integrated (Tiers 2 and 3). Limits:
+- They are project outputs, not achieved reductions or savings.
+- The retailer is much larger than the reader. There is no mid-sized brand case yet.
+- No published case shows intervention-budget modelling in use, so "estimated" and "potential" stay in.
 
-### Message test: what changed and why
+Saitex is left out because it is a manufacturer case and this copy is for brands.
 
-The brief's message ("Move from footprint data to deciding which supplier improvements to prioritise") is **supported, with two adjustments**:
+**Main assumption to test.** That readers already have footprint data and a budget decision coming up. If many are still collecting supplier data, compare this against a data-foundation variant and measure demo requests that sales qualifies.
 
-1. **Add the budget decision.** Prioritising on impact alone is something competitors also communicate (the competitor brief, `outputs/2026-11-29-competitor-brief-draft.md`, found Carbon Trail's cost-per-tonne view and Carbonfact's supplier scenarios). The documented capabilities support a narrower, more useful decision: which improvements to *fund first*, comparing estimated intervention costs with potential reductions. This matches the competitor brief's recommendation to lead with supplier action plans rather than costed planning alone.
-2. **Drop "move from ... to".** It implies a journey and a finished footprint. The copy instead names the gap concretely: a footprint shows a hotspot (for example dyeing) but not which facility, which change or what it could cost.
+**Check before use**
+- The email's reply-first CTA departs from the standard "Request a demo with an expert". Confirm sales are happy to handle replies.
+- Intervention-budget modelling is available to mid-sized brands.
+- The retailer figures may be used in outbound email.
+- Who sends the email, and the legal basis for B2B outreach in each country.
 
-No exclusivity or comparison is claimed. No competitor is named in the copy.
-
-### The practical value
-
-- **Decision it supports:** which supplier facilities and interventions to put a limited reduction budget behind first, and how to make that case to the person who approves spend.
-- **Problem that makes a demo worthwhile:** the reader has some footprint data (product LCA or Scope 3 estimate) and is now expected to propose a supplier reduction plan or budget, but cannot yet say which facilities to start with or what interventions could cost. Weak fit: teams still without usable supplier data; for them the data-foundation pillar ("Build a reliable data foundation") fits better.
-
-### Capabilities used (`context/product-and-offers.md`, Supplier Level)
-
-The copy now leads on two capabilities only, so the post no longer reads as a feature list: intervention-budget modelling comparing investment requirements with potential emissions reductions, and action plan creation and collaboration with suppliers. Benchmarking and attributable-share normalisation were cut from the copy; they are better shown in the demo.
-
-### Evidence used (`context/proof-and-metrics.md`) and how it is placed
-
-| Step in the decision | Case | Figures used | Why it is there |
-| --- | --- | --- | --- |
-| Find the facilities and turn priorities into plans | Global retail leader (undisclosed) | 200+ production facilities discovered; 90 new action plans generated; 40 existing action plans integrated (Tiers 2 and 3) | Shows supplier-level planning at scale. The "40 existing" figure signals that current supplier work is built on, not replaced. |
-
-The email uses only the retailer's 90 and 40 figures to stay within length. The 40 figure is the one most likely to land with a reader who already has some supplier programmes.
-
-**Saitex removed from the post.** Saitex is a manufacturer case, and this post is written for a brand. Placing it in the middle made readers switch perspective halfway through. It suits a manufacturer-facing post or a follow-up showing the facility data a brand would receive, framed as "this is the depth of data you'd see", not as brand prioritisation.
-
-Figures rejected for this message: XD Connects, Promocean, bonprix and the footwear case are about traceability, product data and LCA. They support the data-foundation message, not supplier prioritisation.
-
-**Evidence limits to keep in mind:**
-- All figures are project outputs. They show data collected and action plans created, not reductions achieved, interventions completed or money saved.
-- The global retailer is far larger than the target reader, and there is no mid-sized brand case. The copy doesn't present it as a mid-sized result. When presenting this campaign, name the gap openly and treat a mid-sized brand case as a priority for proof collection.
-- No published case shows intervention-budget modelling in use, so the cost comparison is described as a capability, with "estimated" and "potential" kept throughout.
-- Restricted figures (payback, ROCR, headline counters, interview retailer figures) are not used. Figures from different customers are kept in separate sentences and never combined.
-
-### Main assumption to test
-
-**That sustainability managers at mid-sized brands already have enough footprint data and a near-term budget decision for supplier prioritisation to be their live problem.** If most are still struggling to collect supplier data, this message will reach the right people at the wrong stage.
-
-Suggested test: run this post and email against a data-foundation variant (not yet drafted) with the same audience and CTA, and compare demo requests and, more importantly, the share that sales qualifies. In discovery, ask whether the prospect has a footprint and a reduction budget or target for the coming year.
-
-### Other points to validate before use
-
-- Whether intervention-budget modelling and supplier recommendations are available to mid-sized brands, and with what data requirements (implementation effort and pricing are unpublished).
-- Whether the global retailer figures may be used in outbound email as well as public posts.
-- **CTA in the email (flagged deviation).** The documented CTA is "Request a demo with an expert." For a cold email, that's a big ask from a stranger, so the email asks a yes/no question about the reader's plans and offers the demo as the next step. The demo stays the conversion goal, and no new offer is invented. Confirm sales are happy to handle replies before the demo. The LinkedIn post keeps the standard CTA.
-- Who sends the email, and the legal basis for B2B outreach in each target country.
-
-### Process
-
-- One LinkedIn draft delivered, as the brief asked, instead of the skill's default three hook variants.
-- Humaniser pass ran on the first version. It removed a one-line closer ("That is usually where supplier reduction plans stall", also an unsupported generalisation), softened "costed" to "with estimated costs" and loosened two triads.
-- Revision (evidence placement): humaniser pass ran on the revised version. It cut the interpretive rider "building on work already under way" from the email, merged the budget-approval line into the capability paragraph so the post no longer ends on a line explaining the proof, varied the repeated "Made2Flow supported" openings, added "On the brand side" so Saitex reads clearly as a manufacturer case, and replaced the vague "needs more than that" with "needs facility-level data and cost estimates". Saitex is a named public case, but confirm it may be used in outbound email if it is added there later.
-- Revision 2 (clarity and CTA): cut the post's capability paragraph to two capabilities tied to the dye-house example, removed Saitex from the post, and replaced the email's demo CTA with a reply question. The humaniser pass ran and merged the standalone "Made2Flow helps you make that call" opener into the capability sentence. All figures, capability wording and the demo CTA wording are unchanged.
-- Revision 3 (email subject): replaced the subject with "Which dye house gets next year's budget?". It names the reader's decision and matches the email's first line. It was chosen over a curiosity-led alternative ("The question your footprint can't answer"), which the humaniser flagged as staged. If subject lines are tested later, compare reply rates rather than open rates, because privacy features in email apps make open tracking unreliable.
+**Process.** One LinkedIn draft, as briefed. The humaniser pass ran on all copy.
