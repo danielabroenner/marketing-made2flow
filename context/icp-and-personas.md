@@ -144,7 +144,7 @@ Employee thresholds, revenue ranges and minimum budgets remain unconfirmed.
 
 **Decision criteria:** Data credibility, usability, supplier participation, implementation effort and workflow compatibility.
 
-**Relevant value:** Supplier-friendly data collection, validation, product LCA and actionable environmental insights.
+**Relevant value:** Supplier-friendly data collection, validation, product LCA, actionable environmental insights and prioritisation of supplier facilities and interventions to support budget requests.
 
 **Industry evidence:** Vogue Business Sustainability Leaders Survey (2025); European Fashion Alliance research.
 

@@ -1,14 +1,31 @@
-# Competitor profiles: Carbonfact, Fairly Made, Carbon Trail (draft v2)
+# Competitor brief: Carbonfact, Fairly Made, Carbon Trail
+
+**Status:** DRAFT for review. Internal research, not approved.
+**Reviewed:** 29 November 2026 with the `competitive-researcher` agent.
+**Reader:** Made2Flow marketing and sales.
 
 **Internal: sales and marketing only.** Comparisons and gap analyses need legal review before any outward use.
 
 ## Key takeaways (*Our view*)
 
+- Treat Carbonfact and Carbon Trail as partners as well as competitors. Both list Made2Flow as an integration ([Carbonfact](https://www.carbonfact.com/integrations), [Carbon Trail](https://carbontrail.net/data-integrations/)). Messaging should show where Made2Flow adds value, not attack them. Confirm with Product whether these integrations are live.
+- Lead competitive messaging with supplier action plans. None of the three positions plans run with suppliers through to delivery on its public pages. That means the messaging space is open, not that they lack the capability. Verify in demos and win/loss calls before claiming a gap.
 - Drop any hint that Carbonfact charges suppliers: "Listing and claiming your profile is free" ([FAQ](https://www.carbonfact.com/carbonfact-for-suppliers-helpcenter/is-the-platform-free-for-material-suppliers-what-does-it-cost)).
-- Lead competitive messaging with supplier action plans. None of the three describes plans run with suppliers through to delivery.
 - Against Carbon Trail, "costed planning" alone does not stand out. It shows a MACC with cost per tCO2e ([decarbonisation](https://carbontrail.net/decarbonisation/)).
 - Go easy on process-depth claims. Carbonfact builds the footwear datasets for Fashion for Good's project ([On release](https://press.on-running.com/on-partners-with-fashion-for-good-and-carbonfact-to-tackle-footwears-environmental-data-gap)).
 - Keep "no supplier onboarding" for Fairly Made deals. Fairly Made runs "weekly multilingual onboarding webinars" ([suppliers](https://www.fairlymade.com/our-suppliers)).
+
+## Threat for our ICP (*Our view*, hypothesis)
+
+The ICP is mid-sized European fashion brands, with the sustainability manager as champion. This ranking is based only on public customer logos and positioning. Customer sizes and win/loss data are not verified.
+
+| Rank | Competitor | Why | Where it shows up |
+| --- | --- | --- | --- |
+| 1 | Carbon Trail | Logos include European mid-market brands (CALIDA, Mammut). Its MACC with cost per tCO2e is the closest public overlap with intervention-budget modelling, and it adds compliance tracking. | Decarbonisation and supplier prioritisation deals. |
+| 2 | Carbonfact | Strongest brand and fastest product releases. Its customers range from GANNI to The North Face, and its free supplier network lowers the barrier for buyers. Its public decarbonisation pages are scenario-led rather than supplier-plan-led. | Most evaluations, especially where carbon accounting comes first. |
+| 3 | Fairly Made | Logos lean to luxury, and it leads on traceability and DPP, with no public decarbonisation planning. | DPP and traceability deals; less so for supplier prioritisation. |
+
+How to test this: track which competitor appears in each opportunity and why it was won or lost, starting with the next ten deals.
 
 ## Profiles
 
@@ -89,7 +106,8 @@
 
 1. Remove the supplier-cost contrast from Carbonfact messaging; keep the action-plan contrast.
 2. Build competitive demos around how an intervention budget becomes a supplier action plan.
-3. Ask Product whether the Carbonfact and Carbon Trail integration listings for Made2Flow are live.
+3. Ask Product whether the Carbonfact and Carbon Trail integration listings for Made2Flow are live, and agree with leadership how openly to compete with integration partners.
+4. Before any outward gap claim, check the action-plan gap in at least one competitor demo or win/loss interview.
 
 ## Open questions
 
@@ -100,4 +118,4 @@
 - Why do customers choose Made2Flow over these three? Needs win/loss interviews.
 
 ---
-*Competitors: Carbonfact, Fairly Made, Carbon Trail · Checked 2026-11-29, except facts dated 2026-11-28 (carried over from `context/competitors.md`) · Assumptions: buyers as in `context/icp-and-personas.md`; Made2Flow capabilities only from `context/product-and-offers.md`.*
+*Competitors: Carbonfact, Fairly Made, Carbon Trail · Checked 2026-11-29, except facts dated 2026-11-28 (carried over from an earlier review) · Assumptions: buyers as in `context/icp-and-personas.md`; Made2Flow capabilities only from `context/product-and-offers.md`.*

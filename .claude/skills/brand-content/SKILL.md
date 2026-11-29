@@ -168,7 +168,7 @@ The documented primary CTA is **"Request a demo with an expert."** Adapt the sup
 ## 8. Content workflow
 
 1. Identify the audience, channel, objective and desired action. Ask if the brief leaves the reader unclear.
-2. Select the most relevant customer problem and supporting context.
+2. Select the customer problem from `context/icp-and-personas.md`: one challenge listed for the reader's persona (section 4), the matching item from the industry pain points where one applies (section 5), and one buying trigger where it applies (section 6). Quote each as worded in the file and build the opening on them. If the pillar or value you plan to lead with sits under a different persona in that file or in the audience table above, flag the mismatch. If no listed pain point fits the brief, say so instead of inventing one.
 3. Define one central message, one pillar and the reason the audience should care.
 4. Select documented capabilities and supporting evidence.
 5. Draft the content in the proposed brand voice.
@@ -196,7 +196,7 @@ If the skill is unavailable, report this as a setup gap, do a manual pass for th
 Before delivering content, check:
 
 - Is the intended audience clear, and is there only one reader?
-- Does the opening address a specific, relevant problem?
+- Is the copy built on a named pain point from the reader's persona, and does the opening address it?
 - Is Made2Flow's value explained in practical terms?
 - Does the content reflect the documented positioning and one pillar?
 - Is there a bottom-line angle, with no ROI, savings or compliance promise?
@@ -217,7 +217,7 @@ Deliver the finished content first. For LinkedIn posts, that means three labelle
 
 Where useful, include a short internal note identifying:
 
-- Target audience and core pain point.
+- Target audience, and the persona pain point and trigger used, quoted from `context/icp-and-personas.md` and mapped to where each appears in the copy.
 - Messaging pillar, angle and campaign objective.
 - Supporting context and evidence used.
 - Assumptions or claims requiring validation.
