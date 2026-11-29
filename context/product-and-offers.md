@@ -195,12 +195,4 @@ Also avoid: describing Company Level beyond what section 2.4 confirms, and quoti
 
 ## 6. Key sources
 
-- [Made2Flow homepage](https://www.made2flow.com/)
-- [About Made2Flow](https://www.made2flow.com/about)
-- [Data Gathering](https://www.made2flow.com/data-gathering)
-- [Product Level](https://www.made2flow.com/product-level)
-- [Supplier Level](https://www.made2flow.com/supplier-level)
-- [Company Level](https://www.made2flow.com/company-level)
-- [Solutions for Manufacturers](https://www.made2flow.com/for-suppliers)
-- [Customer Case Studies](https://www.made2flow.com/case-studies)
-- [Privacy policy](https://www.made2flow.com/privacy-policy)
+Source links: `outputs/2026-11-29-context-sources.md`.

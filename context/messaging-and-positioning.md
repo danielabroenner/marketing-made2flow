@@ -168,10 +168,4 @@ Suggested validation steps are sales recommendations, not confirmed standard ser
 
 ## 6. Key sources
 
-- [Made2Flow homepage](https://www.made2flow.com/)
-- [About Made2Flow](https://www.made2flow.com/about)
-- [Made2Flow Product Level](https://www.made2flow.com/product-level)
-- [Made2Flow Supplier Level](https://www.made2flow.com/supplier-level)
-- [Made2Flow Data Gathering](https://www.made2flow.com/data-gathering)
-- [Fashion for Good: Interview with Made2Flow CEO Tal Shogol, February 2025](https://www.fashionforgood.com/our_news/in-conversation-with-made2flow-gathering-healthy-impact-data-across-the-supply-chain/)
-- [Made2Flow Customer Case Studies](https://www.made2flow.com/case-studies)
+Source links: `outputs/2026-11-29-context-sources.md`.

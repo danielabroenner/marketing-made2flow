@@ -349,22 +349,4 @@ Validate through CRM data, customer interviews and sales feedback:
 
 ## 8. Key sources
 
-### Company and customer evidence
-
-- [Made2Flow website](https://www.made2flow.com/)
-- [Made2Flow customer cases](https://www.made2flow.com/case-studies)
-- [Manufacturer solutions](https://www.made2flow.com/for-suppliers)
-- [Fashion for Good CEO interview, February 2025](https://www.fashionforgood.com/our_news/in-conversation-with-made2flow-gathering-healthy-impact-data-across-the-supply-chain/)
-
-### Industry research
-
-- [McKinsey: Sustainable style — How fashion can reduce Tier 2 emissions (2025)](https://www.mckinsey.com/industries/retail/our-insights/sustainable-style-how-fashion-can-reduce-tier-2-emissions). Research conducted with Made2Flow; not independent product validation.
-- [McKinsey: Reimagining the apparel value chain amid volatility (2024)](https://www.mckinsey.com/industries/retail/our-insights/reimagining-the-apparel-value-chain-amid-volatility)
-- [Vogue Business: Sustainability Leaders Survey (2025)](https://www.vogue.com/article/sustainability-leaders-on-2025s-seismic-vibe-shift). Limited survey sample.
-- [European Fashion Alliance: Status of European Fashion (2024)](https://www.europeanfashionalliance.org/news/the-status-of-european-fashion-report-2024)
-- [European Fashion Alliance: Needs of the European Creativity-Driven Fashion Industry (2025 report, released 2026)](https://www.europeanfashionalliance.org/news/report-on-the-needs-of-the-european-creativity-driven-fashion-industry). SME research, not specifically mid-sized Made2Flow prospects.
-- [Stockholm Environment Institute: Environmental data and EU circular textile regulation (2026)](https://www.sei.org/publications/eu-circular-textile-regulation/). Exploratory manufacturer research.
-- [EY: Fashion supply chain decarbonisation (2026)](https://www.ey.com/en_gl/insights/sustainability/how-fashion-can-accelerate-supply-chain-decarbonization)
-- [Apparel Impact Institute: Sustainable Finance](https://apparelimpact.org/sustainable-finance/)
-- [BoF–McKinsey: State of Fashion 2025](https://www.businessoffashion.com/reports/news-analysis/the-state-of-fashion-2025-bof-mckinsey-report/)
-- [European Commission: Textile Apparel and Digital Product Passports](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en)
+Source links: `outputs/2026-11-29-context-sources.md`.

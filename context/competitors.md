@@ -55,7 +55,6 @@ Carbonfact and Carbon Trail both list Made2Flow as an integration or data source
 
 ## 5. Key sources
 
-- [Carbonfact](https://www.carbonfact.com/)
-- [Fairly Made](https://www.fairlymade.com/)
-- [Carbon Trail](https://carbontrail.net/)
-- Full sourced research: `outputs/2026-11-29-competitor-brief-draft.md`
+Source links: `outputs/2026-11-29-context-sources.md`.
+
+Detailed competitor research: `outputs/2026-11-29-competitor-brief-draft.md`.

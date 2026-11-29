@@ -155,8 +155,4 @@ The following evidence would strengthen Made2Flow's commercial messaging:
 
 ## 5. Key sources
 
-- [Made2Flow customer case studies](https://www.made2flow.com/case-studies)
-- [bonprix Sustainability Passport press release, June 2024](https://www.bonprix.no/corporate/newsroom/news/mehr-transparenz-ber-produktherkunft-und-umweltauswirkungen-bonprix-launcht-badekollektion-mit-sustainability-passport)
-- [Fashion for Good CEO interview, February 2025](https://www.fashionforgood.com/our_news/in-conversation-with-made2flow-gathering-healthy-impact-data-across-the-supply-chain/)
-- [Just Style Excellence Awards 2025](https://www.just-style.com/featured-company/2025-made2flow/)
-- [Innovation Forum: Driving apparel supply chain decarbonisation at scale, May 2026](https://innovationforum.co.uk/insight/driving-apparel-supply-chain-decarbonization-at-scale-the-key-pillars/)
+Source links: `outputs/2026-11-29-context-sources.md`.
