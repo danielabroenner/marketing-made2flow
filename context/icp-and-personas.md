@@ -1,6 +1,6 @@
 # Made2Flow: Audience and personas
 
-**Updated:** 28 November 2026
+**Updated:** 29 November 2026
 
 ## Overview
 
@@ -12,11 +12,11 @@ An ICP describes a company that may be a good fit. A persona describes a person 
 
 | Possible ICP                           | Main need to test                                                                | Evidence of fit                                                                                                              | Key question                                                                         |
 | -------------------------------------- | -------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| **Mid-market European fashion brands** | Understand product impact, guide design choices and support product disclosures. | Product life cycle assessment (LCA), EcoDesign and disclosure support. Mid-market size and European focus remain hypotheses. | Does the recurring need justify the price and setup?                                 |
+| **Mid-market European fashion brands** | Understand product impact, guide design choices and support product disclosures. | Product life cycle assessment (LCA), EcoDesign and disclosure support. bonprix's product-passport pilot shows the use case, though at a large brand. Mid-market size and European focus remain hypotheses. | Does the recurring need justify the price and setup?                                 |
 | **Large fashion brands and retailers** | Prioritise supplier actions and allocate a decarbonisation budget.               | Supplier benchmarking, intervention modelling and action plans; a published retailer case shows plan delivery.               | Can it support the supplier programme and work with existing tools?                  |
 | **Garment and textile manufacturers**  | Respond to client data requests and identify production improvements.            | A manufacturer-facing offer and the published Saitex case. Export focus is a possible subsegment.                            | Who pays, what data will clients accept and what work must the manufacturer provide? |
 
-The segments can overlap. Public evidence supports these use cases, rather than a ranking by commercial value. Pricing, implementation effort, preferred company sizes and buying speed remain unconfirmed.
+The segments can overlap. The CEO names "fashion brands and manufacturers" as customers and says 20% of clients are in other, unnamed sectors ([Fashion for Good interview](https://www.fashionforgood.com/our_news/in-conversation-with-made2flow-gathering-healthy-impact-data-across-the-supply-chain/), 19 Feb 2025). Public evidence supports these use cases, rather than a ranking by commercial value. Pricing, implementation effort, preferred company sizes and buying speed remain unconfirmed.
 
 ## Personas
 
@@ -43,7 +43,7 @@ These are possible sources to test, rather than confirmed buyer habits.
 | Finance                     | Internal business cases, supplier proposals and advisers.                                                 |
 | Manufacturer lead           | Client requests, industry associations, trade events and group networks.                                  |
 
-## Problems & pain points (hypotheses)
+## Problems & pain points 
 
 These are working hypotheses drawn from Made2Flow's published cases and offer, not interview findings. Test them before using them as facts in copy.
 
@@ -56,7 +56,7 @@ These are working hypotheses drawn from Made2Flow's published cases and offer, n
 - **Why current approaches may fall short:** spend-based or secondary-data footprints may not be detailed enough to steer investment, and one-off studies do not track progress.
 - **Time cost:** collecting and checking supplier data takes up a small team's time (to test with mid-sized brands).
 - **Financial cost:** interventions chosen without cost or payback estimates. Regulatory exposure depends on company size: check current CSRD scope after the EU Omnibus simplification, which has narrowed coverage, and check ESPR/DPP and EPR timelines per product group.
-- **Opportunity cost:** sustainability teams struggle to show value to sourcing, product and strategy.
+- **Opportunity cost:** sustainability teams struggle to show value to sourcing, product and strategy. Made2Flow's CEO names this pain too (Fashion for Good interview, 2025): it's the company's view, not buyer research.
 - **Emotional tension:** a public target with no credible path, fear of greenwashing claims and supplier friction.
 
 For mid-sized brands (ICP 1), the more likely pains are product-level: impact data for design choices and product disclosures, with a small team. France-specific disclosure is not a lead angle.
@@ -70,11 +70,11 @@ For mid-sized brands (ICP 1), the more likely pains are product-level: impact da
 
 ## Objections
 
-See `messaging-and-positioning.md` §5.
+See `messaging-and-positioning.md`
 
 ## Anti-personas (hypotheses: likely poor fit)
 
 - **Small DTC brands with a handful of suppliers:** likely need a quick product footprint, not supplier programmes.
 - **Buyers who only want a compliance checkbox:** no intent to act on suppliers, so the action-planning capabilities add little.
-- **Companies outside consumer goods:** Made2Flow's published cases and offer focus on textiles and consumer goods.
+- **Companies outside consumer goods:** Made2Flow's published cases and offer focus on textiles and consumer goods. About 20% of clients are in other sectors (CEO, 2025), so check which sectors before ruling one out.
 - **Brands with no budget for interventions:** intervention-budget modelling needs some spend to work with.
