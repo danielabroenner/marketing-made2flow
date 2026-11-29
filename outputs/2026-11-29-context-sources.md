@@ -62,4 +62,16 @@
 - [Carbon Trail Trust Center](https://carbontrail.net/trust-center/) (methodology assurance claim, checked 2026-11-29)
 - [BusinessCloud: ASUENE acquires Secaro, 24 July 2026](https://businesscloud.co.uk/news/global-swoop-for-uks-secaro-alongside-87m-deal/)
 - [Secaro](https://secaro.io/)
-- Full sourced research: `outputs/2026-11-29-competitor-brief-draft.md`
+- [Carbonfact Suppliers Network](https://www.carbonfact.com/suppliers-network)
+- [Carbonfact Decarbonization](https://www.carbonfact.com/decarbonization)
+- [Carbonfact acquires Vaayu](https://www.carbonfact.com/blog/carbonfact-acquires-vaayu)
+- [Carbonfact G2 reviews](https://www.g2.com/products/carbonfact/reviews)
+- [Fairly Made pricing](https://www.fairlymade.com/pricing)
+- [Fairly Made suppliers](https://www.fairlymade.com/our-suppliers)
+- [Fairly Made case studies](https://www.fairlymade.com/case-studies)
+- [Carbon Trail decarbonisation](https://carbontrail.net/decarbonisation/)
+- [Carbon Trail primary supplier data](https://carbontrail.net/primary-supplier-data/)
+- [Carbon Trail pricing](https://carbontrail.net/pricing/)
+- [Carbon Trail customers](https://carbontrail.net/customers/)
+- [Carbon Trail about us](https://carbontrail.net/about-us/)
+- Full sourced research: `outputs/2026-11-29-carbonfact-profile-draft.md`, `outputs/2026-11-29-fairly-made-profile-draft.md`, `outputs/2026-11-29-carbon-trail-profile-draft.md`

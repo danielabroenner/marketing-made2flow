@@ -4,9 +4,9 @@
 
 ## Usage rules
 
-This file defines Made2Flow's working positioning, messaging pillars, claim guardrails, differentiation hypotheses and objection-handling guidance. Brand voice and writing rules live in the `brand-content` skill.
+This file defines Made2Flow's working positioning, messaging pillars, claim guardrails, differentiation and objection-handling guidance. Brand voice and writing rules live in the `brand-content` skill.
 
-It draws on Made2Flow's public communications. Proposed positioning, messaging and differentiation hypotheses are working recommendations, not confirmed internal brand strategy.
+It draws on Made2Flow's public communications. Proposed positioning, messaging and differentiation are working recommendations, not confirmed internal brand strategy.
 
 Use alongside:
 
@@ -109,7 +109,7 @@ Evidence rules live in `proof-and-metrics.md`, section 1. Use only figures liste
 
 ## 4. Competitive differentiation
 
-The following are working differentiation hypotheses based on publicly documented Made2Flow capabilities. Validate and refine them through competitor research and customer evidence.
+The following differentiation areas are based on publicly documented Made2Flow capabilities. Some competitors offer similar capabilities: check `competitors.md`, section 3, before using any of them as a contrast.
 
 ### Potential lead differentiation
 
@@ -143,7 +143,7 @@ These capabilities remain valuable when relevant to customer needs. However, do 
 - Validate comparative statements against current competitor research.
 - Do not claim superiority, exclusivity or competitive advantage without supporting evidence.
 
-`competitors.md`, section 3, records how each hypothesis holds up against current competitors.
+`competitors.md`, section 3, records where current competitors offer the same.
 
 ## 5. Objection handling
 

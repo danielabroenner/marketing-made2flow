@@ -23,6 +23,7 @@ Connect marketing recommendations to customer needs, business objectives and com
 - Challenge assumptions and consider alternative explanations.
 - Distinguish verified facts, company claims, strategic hypotheses and fictional data.
 - Never invent product capabilities, pricing, results or statistics.
+- Keep every output factual and specific: no filler, hype or padding. If a sentence adds no information, cut it.
 - Prioritise primary sources and include source links when conducting research.
 - Identify information gaps rather than filling them with unsupported assumptions.
 - Write in clear, concise British English.
