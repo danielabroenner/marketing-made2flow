@@ -64,7 +64,7 @@ Hi {first_name},
 
 If {company} is planning supplier improvements for next year, you may already know which facilities and processes carry the most emissions. Choosing which change to pursue first is harder, because the options differ in estimated cost, potential reduction and what each facility can realistically take on.
 
-Made2Flow sets the estimated cost of each intervention next to its potential emissions reduction, with recommendations tailored to each facility's processes and machinery. That gives you a starting point you can explain to colleagues and suppliers, with the estimates behind it.
+At Made2Flow, we set the estimated cost of each intervention next to its potential emissions reduction, with recommendations tailored to each facility's processes and machinery. That gives you a starting point you can explain to colleagues and suppliers, with the estimates behind it.
 
 Would a demo focused on supplier prioritisation be useful for your planning?
 
