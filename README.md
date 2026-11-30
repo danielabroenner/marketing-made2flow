@@ -28,7 +28,7 @@ Shared home for Made2Flow's marketing: company and product knowledge, audience a
 
 | Deliverable | File | Status |
 | --- | --- | --- |
-| Competitor brief | `outputs/2026-11-29-competitor-brief-draft.md` | Draft |
+| Competitor brief | `outputs/2026-11-30-competitor-brief-draft.pdf` | Draft |
 | Campaign: LinkedIn post and email | `outputs/2026-11-29-supplier-prioritisation-linkedin-email-draft.md` | Draft |
 | Measurement demo, part A: dataset | `outputs/2026-11-29-q3-marketing-dataset-draft.md` (master copy in Google Sheets) | Draft, fictional data |
 | Measurement demo, part A: performance review | `outputs/2026-11-29-q3-performance-review-draft.md` | Draft, fictional data |
