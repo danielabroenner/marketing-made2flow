@@ -8,7 +8,7 @@
 
 ---
 
-## LinkedIn post: selected draft and two optional hook variants (company page)
+## LinkedIn post: selected post and two optional hook variants (company page)
 
 ### Draft A: Reframe (optional hook variant)
 
@@ -38,27 +38,27 @@ Made2Flow compares estimated intervention costs with potential emissions reducti
 
 If you're working out where to start with suppliers, request a demo with an expert. Link in the comments.
 
-### Draft C: Specific question (selected submission post)
+### Selected submission post
 
-Which of your dye houses could start reducing emissions next year without a major capital project?
+Your highest-emitting supplier may not be the best place to start.
 
-An emissions ranking won't tell you. For each option, you also need to know:
+A reduction project also needs a realistic route to implementation: the right technical conditions, access to funding and agreement with the supplier.
 
-1. How much could it reduce within your share of the facility's output?
-2. Can the facility realistically make the change with its machinery, processes and access to funding?
-3. What investment or staff time would it take?
+For a sustainability manager, that means turning a footprint into a proposal that sourcing colleagues and production partners can work with.
 
-The answer may point away from your top emitter.
+Which change is feasible?  
+What could it reduce?  
+What might it cost?
 
-Illustrative example: replacing an ageing boiler at your largest dye house is a major capital project its owner hasn't planned for. Assume a smaller dye house could recover heat from its hot dyeing wastewater with a much smaller investment. Starting there could get a reduction project moving while the boiler discussion continues.
+Made2Flow helps compare estimated costs with potential emissions reductions, with recommendations tailored to each facility's processes and machinery.
 
-Made2Flow sets estimated intervention costs against potential emissions reductions for each facility, with recommendations tailored to its processes and machinery.
+That gives your team a more specific starting point: an improvement to explore with the supplier, and the estimates behind it.
 
-If you're planning supplier work for next year, request a demo with an expert. Link in the comments.
+Working on your next supplier reduction plan? Request a demo with an expert. Link in the comments.
 
-**First comment (all drafts):** Request a demo with an expert: [link to demo form]
+**First comment (all versions):** Request a demo with an expert: [link to demo form]
 
-**Selected for submission:** Draft C. Its hook asks a specific planning question the reader can answer about their own suppliers. Drafts A and B are optional hook variants, not part of the submission.
+**Selected for submission:** the post above. Drafts A and B are optional hook variants, not part of the submission.
 
 ---
 
