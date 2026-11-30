@@ -42,11 +42,17 @@ If you're working out where to start with suppliers, request a demo with an expe
 
 Which of your dye houses could start reducing emissions next year without a major capital project?
 
-An emissions ranking won't tell you. For each option, you also need to know how much it could reduce within your share of the facility's output, whether the facility can realistically make the change with its machinery, processes and access to funding, and what investment or staff time it would take.
+An emissions ranking won't tell you. For each option, you also need to know:
 
-The answer may point away from your top emitter. As an illustrative example, replacing an ageing boiler at your largest dye house may be a project its owner hasn't planned for. Assume a smaller dye house could recover heat from its hot dyeing wastewater with a much smaller investment. Starting there could get a reduction project moving while the boiler discussion continues.
+1. How much could it reduce within your share of the facility's output?
+2. Can the facility realistically make the change with its machinery, processes and access to funding?
+3. What investment or staff time would it take?
 
-Made2Flow compares estimated intervention costs with potential emissions reductions, facility by facility, and gives each supplier recommendations based on its processes, machinery, geography and access to funding.
+The answer may point away from your top emitter.
+
+Illustrative example: replacing an ageing boiler at your largest dye house is a major capital project its owner hasn't planned for. Assume a smaller dye house could recover heat from its hot dyeing wastewater with a much smaller investment. Starting there could get a reduction project moving while the boiler discussion continues.
+
+Made2Flow sets estimated intervention costs against potential emissions reductions for each facility, with recommendations tailored to its processes and machinery.
 
 If you're planning supplier work for next year, request a demo with an expert. Link in the comments.
 
