@@ -1,7 +1,5 @@
 # Competitor profile: Carbonfact
 
-**Internal, approved.** Checked 29 November 2026 unless marked.
-
 ## About
 
 Carbonfact was founded in Paris in 2021 and says it has "raised $17 million" ([about](https://www.carbonfact.com/about), earlier review). In May 2026 it acquired Vaayu, another fashion LCA (life cycle assessment) provider, and now claims 300+ brands ([blog](https://www.carbonfact.com/blog/carbonfact-acquires-vaayu), vendor claim). It sells carbon accounting, product LCA and decarbonisation add-ons to apparel and footwear brands and their suppliers ([home](https://www.carbonfact.com/)).
