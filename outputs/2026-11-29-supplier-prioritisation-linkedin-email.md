@@ -10,7 +10,7 @@
 
 ## LinkedIn post: selected draft and two optional hook variants (company page)
 
-### Draft A: Reframe (selected submission post)
+### Draft A: Reframe (optional hook variant)
 
 Your highest-emitting supplier may not be the best place to start.
 
@@ -38,7 +38,7 @@ Made2Flow compares estimated intervention costs with potential emissions reducti
 
 If you're working out where to start with suppliers, request a demo with an expert. Link in the comments.
 
-### Draft C: Specific question (optional hook variant)
+### Draft C: Specific question (selected submission post)
 
 Which of your dye houses could start reducing emissions next year without a major capital project?
 
@@ -52,7 +52,7 @@ If you're planning supplier work for next year, request a demo with an expert. L
 
 **First comment (all drafts):** Request a demo with an expert: [link to demo form]
 
-**Selected for submission:** Draft A. Its hook states the insight within the first line, and the numbered three-question test is the part most worth saving. Drafts B and C are optional hook variants, not part of the submission.
+**Selected for submission:** Draft C. Its hook asks a specific planning question the reader can answer about their own suppliers. Drafts A and B are optional hook variants, not part of the submission.
 
 ---
 
