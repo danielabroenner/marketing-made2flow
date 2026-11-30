@@ -22,7 +22,7 @@ Shared home for Made2Flow's marketing: company and product knowledge, audience a
 | `.claude/skills/brand-content/` | How we write: brand voice, writing rules, channel guidance and examples |
 | `.claude/agents/competitive-researcher.md` | How we research competitors: method and report templates |
 | `.mcp.json` + `.claude/firecrawl-mcp.sh` | Firecrawl web research connection |
-| `outputs/` | Deliverables, named `YYYY-MM-DD-task-name.md`, with `-draft` until approved |
+| `outputs/` | Deliverables and research, named `YYYY-MM-DD-task-name.md`. Working files keep `-draft` until approved; the submitted deliverables dropped it at submission, which is not an approval |
 
 ## Start here: submitted deliverables
 
