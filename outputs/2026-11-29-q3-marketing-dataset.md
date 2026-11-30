@@ -1,6 +1,6 @@
 # Sample marketing dataset: Q3 2026 (FICTIONAL)
 
-**Status:** DRAFT. Fictional data, created for the measurement demonstration in the assignment brief (part A). These are not Made2Flow results and must not be quoted as such.
+**Status:** Fictional data, created for the measurement demonstration in the assignment brief (part A). These are not Made2Flow results and must not be quoted as such.
 **Created:** 29 November 2026
 **Live copy:** Google Sheet "Made2Flow marketing performance Q3 2026 (FICTIONAL sample data)", https://docs.google.com/spreadsheets/d/11o6ZKguwbubT9DN2-5jypD47mfyLRD4kvryUjD7x4qw/edit (connected through the Google Sheets MCP connector). The sheet is the master copy, so if the two differ, use the sheet.
 
@@ -8,7 +8,7 @@
 
 | Tab | Contents |
 | --- | --- |
-| Performance review | The Q3 review (`outputs/2026-11-29-q3-performance-review-draft.md`), with every figure as a formula over the other tabs. |
+| Performance review | The Q3 review (`outputs/2026-11-29-q3-performance-review.md`), with every figure as a formula over the other tabs. |
 | Campaigns | 10 campaign records. Inputs in blue (spend to qualified opps, staff hours). Contract value, pipeline, staff cost, fully loaded cost and efficiency ratios are formulas. |
 | Channel summary | SUMIFS roll-up by channel: spend, leads, MQLs, opps, pipeline, cost per lead and opp, lead-to-opp rate, share of spend and pipeline, and the same on a fully loaded basis (spend plus staff cost). |
 | Assumptions | Contract value per ICP segment, staff cost per hour, planned budget, the Q3 target (12 qualified opportunities, fictional), reporting rules and funnel definitions. Changing an input updates every figure that uses it. |

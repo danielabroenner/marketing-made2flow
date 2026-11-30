@@ -28,11 +28,11 @@ Shared home for Made2Flow's marketing: company and product knowledge, audience a
 
 | Deliverable | File | Status |
 | --- | --- | --- |
-| Competitor brief | [`outputs/2026-11-30-competitor-brief-draft.pdf`](outputs/2026-11-30-competitor-brief-draft.pdf) | Draft |
-| Campaign: LinkedIn post and email | [`outputs/2026-11-29-supplier-prioritisation-linkedin-email-draft.md`](outputs/2026-11-29-supplier-prioritisation-linkedin-email-draft.md) | Draft |
-| Measurement demo, part A: dataset | [`outputs/2026-11-29-q3-marketing-dataset-draft.md`](outputs/2026-11-29-q3-marketing-dataset-draft.md) (master copy in Google Sheets) | Draft, fictional data |
-| Measurement demo, part A: performance review | [`outputs/2026-11-29-q3-performance-review-draft.md`](outputs/2026-11-29-q3-performance-review-draft.md) | Draft, fictional data |
-| Measurement demo, part B: Google Sheets connection | [`outputs/2026-11-29-mcp-connection-draft.md`](outputs/2026-11-29-mcp-connection-draft.md) | Draft |
+| Competitor brief | [`outputs/2026-11-30-competitor-brief.pdf`](outputs/2026-11-30-competitor-brief.pdf) | Submitted for review |
+| Campaign: LinkedIn post and email | [`outputs/2026-11-29-supplier-prioritisation-linkedin-email.md`](outputs/2026-11-29-supplier-prioritisation-linkedin-email.md) | Submitted for review |
+| Measurement demo, part A: dataset | [`outputs/2026-11-29-q3-marketing-dataset.md`](outputs/2026-11-29-q3-marketing-dataset.md) (master copy in Google Sheets) | Submitted for review, fictional data |
+| Measurement demo, part A: performance review | [`outputs/2026-11-29-q3-performance-review.md`](outputs/2026-11-29-q3-performance-review.md) | Submitted for review, fictional data |
+| Measurement demo, part B: Google Sheets connection | [`outputs/2026-11-29-mcp-connection.md`](outputs/2026-11-29-mcp-connection.md) | Submitted for review |
 
 ## Ground rules
 

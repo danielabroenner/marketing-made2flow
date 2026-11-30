@@ -1,6 +1,6 @@
-# Campaign draft: supplier prioritisation (LinkedIn post and prospecting email)
+# Campaign: supplier prioritisation (LinkedIn post and prospecting email)
 
-**Status:** DRAFT for review. Not approved, not published, not sent.
+**Status:** For review. Not approved, not published, not sent.
 **Revised:** 29 November 2026 with the `brand-content` skill. Humaniser pass ran.
 **Reader:** sustainability manager at a mid-sized European fashion brand considering supplier improvements.
 **Objective:** qualified demo requests.

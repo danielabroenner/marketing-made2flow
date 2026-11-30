@@ -1,6 +1,6 @@
 # Marketing performance review: Q3 2026
 
-**DRAFT. Based on a fictional dataset. These are not Made2Flow results.**  
+**Based on a fictional dataset. These are not Made2Flow results.**  
 Period: 1 July to 30 September 2026, opportunities counted to 31 October. Source: Google Sheet "Made2Flow marketing performance Q3 2026 (FICTIONAL sample data)". Every figure below can be traced to a cell there. The live version is the sheet's "Performance review" tab, where every figure is a formula. If the two differ, use the tab.
 
 **Headline:** Marketing delivered 10 of the 12 qualified opportunities targeted (83%), at 99% of budget. Half came from formats built on direct conversation, which turned leads into opportunities nearly four times as often as volume formats. The formats count leads differently, so treat the gap as a direction, not a precise multiple.
