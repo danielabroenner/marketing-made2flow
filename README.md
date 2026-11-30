@@ -24,15 +24,28 @@ Shared home for Made2Flow's marketing: company and product knowledge, audience a
 | `.mcp.json` + `.claude/firecrawl-mcp.sh` | Firecrawl web research connection |
 | `outputs/` | Deliverables, named `YYYY-MM-DD-task-name.md`, with `-draft` until approved |
 
-## Assignment deliverables
+## Start here: submitted deliverables
 
-| Deliverable | File | Status |
-| --- | --- | --- |
-| Competitor brief | [`outputs/2026-11-30-competitor-brief.pdf`](outputs/2026-11-30-competitor-brief.pdf) | Submitted for review |
-| Campaign: LinkedIn post and email | [`outputs/2026-11-29-supplier-prioritisation-linkedin-email.md`](outputs/2026-11-29-supplier-prioritisation-linkedin-email.md) | Submitted for review |
-| Measurement demo, part A: dataset | [`outputs/2026-11-29-q3-marketing-dataset.md`](outputs/2026-11-29-q3-marketing-dataset.md) (master copy in Google Sheets) | Submitted for review, fictional data |
-| Measurement demo, part A: performance review | [`outputs/2026-11-29-q3-performance-review.md`](outputs/2026-11-29-q3-performance-review.md) | Submitted for review, fictional data |
-| Measurement demo, part B: Google Sheets connection | [`outputs/2026-11-29-mcp-connection.md`](outputs/2026-11-29-mcp-connection.md) | Submitted for review |
+The five main outputs for the home assignment:
+
+| Deliverable | Contents |
+| --- | --- |
+| [Competitor brief (PDF)](outputs/2026-11-30-competitor-brief.pdf) | Comparison of Carbonfact, Fairly Made and Carbon Trail, with opportunities for Made2Flow. |
+| [Campaign: LinkedIn post and email](outputs/2026-11-29-supplier-prioritisation-linkedin-email.md) | Campaign aimed at generating qualified demo requests from sustainability managers at mid-sized European fashion brands. |
+| [Fictional marketing dataset](outputs/2026-11-29-q3-marketing-dataset.md) | Ten campaigns across three channels, including assumptions and a link to the Google Sheet. |
+| [Q3 performance review](outputs/2026-11-29-q3-performance-review.md) | Analysis of the fictional dataset and recommendations for the following quarter. |
+| [MCP connection demonstration](outputs/2026-11-29-mcp-connection.md) | Google Sheets connection, demonstrated workflow, tool choice and potential future use. |
+
+## Supporting research and source files
+
+These background files provide the research trail and editable sources behind the submitted deliverables.
+
+- [Carbonfact profile](outputs/2026-11-29-carbonfact-profile.md)
+- [Fairly Made profile](outputs/2026-11-29-fairly-made-profile.md)
+- [Carbon Trail profile](outputs/2026-11-29-carbon-trail-profile.md)
+- [Made2Flow channel audit](outputs/2026-11-30-made2flow-channel-audit-draft.md)
+- [Sources supporting the context files](outputs/2026-11-29-context-sources.md)
+- [Editable HTML source for the competitor brief](outputs/2026-11-30-competitor-brief.html)
 
 ## Ground rules
 
