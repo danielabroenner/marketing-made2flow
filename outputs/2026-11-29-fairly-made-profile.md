@@ -1,7 +1,5 @@
 # Competitor profile: Fairly Made
 
-*Internal, approved. Checked 29 November 2026; "earlier review" facts not rechecked.*
-
 ## About
 
 Fairly Made is based in Paris and Milan, was founded in 2018 and raised €15m in May 2025 ([our story](https://www.fairlymade.com/our-story), earlier review). It sells fashion brands a modular platform covering traceability, product LCA and Digital Product Passports (DPPs), with add-ons for Ecodesign, chemicals and supply chain risk ([pricing](https://www.fairlymade.com/pricing)). It claims "+ 150 companies" and "a network of 35,000 suppliers" ([home](https://www.fairlymade.com/), vendor claims).
