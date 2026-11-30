@@ -8,35 +8,7 @@
 
 ---
 
-## LinkedIn post: selected post and two optional hook variants (company page)
-
-### Draft A: Reframe (optional hook variant)
-
-Your highest-emitting supplier may not be the best place to start.
-
-A footprint shows where emissions occur. To choose what to improve first, ask three more questions of each option:
-
-1. How much could it reduce within your share of that facility's output?
-2. Can the facility realistically make the change, given its machinery, processes and access to funding?
-3. What investment or staff time would it take?
-
-An illustrative example: take two dye houses. The larger emitter runs an ageing boiler, and replacing it would be a major capital project its owner hasn't planned for. Assume the smaller one could recover heat from its hot dyeing wastewater with a much smaller investment. Starting there could get a reduction project moving while the boiler discussion continues.
-
-Made2Flow compares estimated intervention costs with potential emissions reductions, facility by facility, and gives each supplier recommendations based on its processes, machinery, geography and access to funding.
-
-If you're deciding where to start with suppliers, request a demo with an expert. Link in the comments.
-
-### Draft B: Problem (optional hook variant)
-
-The hotspot analysis is finished. Now someone wants to know which supplier project comes first.
-
-An emissions ranking answers only part of that. For each option, you also need to know how much it could reduce within your share of the facility's output, whether the facility can realistically make the change with its machinery, processes and access to funding, and what investment or staff time it would take.
-
-An illustrative example: take two dye houses. The larger emitter needs a new boiler, a major capital project its owner hasn't planned for. Assume the smaller one could recover heat from its hot dyeing wastewater with a much smaller investment. Starting there could get a reduction project moving while the boiler discussion continues.
-
-Made2Flow compares estimated intervention costs with potential emissions reductions, facility by facility, and gives each supplier recommendations based on its processes, machinery, geography and access to funding.
-
-If you're working out where to start with suppliers, request a demo with an expert. Link in the comments.
+## LinkedIn post: selected post and one optional hook variant (company page)
 
 ### Selected submission post
 
@@ -56,9 +28,21 @@ That gives your team a more specific starting point: an improvement to explore w
 
 Working on your next supplier reduction plan? Request a demo with an expert. Link in the comments.
 
+### Optional hook variant: problem-led
+
+The hotspot analysis is finished. Now someone wants to know which supplier project comes first.
+
+An emissions ranking answers only part of that. For each option, you also need to know how much it could reduce within your share of the facility's output, whether the facility can realistically make the change with its machinery, processes and access to funding, and what investment or staff time it would take.
+
+An illustrative example: take two dye houses. The larger emitter needs a new boiler, a major capital project its owner hasn't planned for. Assume the smaller one could recover heat from its hot dyeing wastewater with a much smaller investment. Starting there could get a reduction project moving while the boiler discussion continues.
+
+Made2Flow compares estimated intervention costs with potential emissions reductions, facility by facility, and gives each supplier recommendations based on its processes, machinery, geography and access to funding.
+
+If you're working out where to start with suppliers, request a demo with an expert. Link in the comments.
+
 **First comment (all versions):** Request a demo with an expert: [link to demo form]
 
-**Selected for submission:** the post above. Drafts A and B are optional hook variants, not part of the submission.
+**Selected for submission:** the first post. The problem-led version is an optional hook variant, not part of the submission.
 
 ---
 
