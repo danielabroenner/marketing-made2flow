@@ -3,7 +3,7 @@
 **DRAFT. Based on a fictional dataset. These are not Made2Flow results.**  
 Period: 1 July to 30 September 2026, opportunities counted to 31 October. Source: Google Sheet "Made2Flow marketing performance Q3 2026 (FICTIONAL sample data)". Every figure below can be traced to a cell there. The live version is the sheet's "Performance review" tab, where every figure is a formula. If the two differ, use the tab.
 
-**Headline:** Marketing delivered 10 of the 12 qualified opportunities targeted (83%), at 99% of budget. Half came from formats built on direct conversation, which turned leads into opportunities nearly four times as often as volume formats.
+**Headline:** Marketing delivered 10 of the 12 qualified opportunities targeted (83%), at 99% of budget. Half came from formats built on direct conversation, which turned leads into opportunities nearly four times as often as volume formats. The formats count leads differently, so treat the gap as a direction, not a precise multiple.
 
 ## 1. Budget and efficiency
 
@@ -31,9 +31,9 @@ Opportunities are the main measure because the pipeline value depends on assumed
 
 ## 3. What worked and why
 
-**Direct conversations converted best.** Outbound email, conference meetings and the roundtable produced 5 of the 10 opportunities from just 60 leads (8.3% lead to opportunity). Lead forms, the guide, the webinar and nurture emails produced 4 opportunities from 181 leads (2.2%). The organic LinkedIn series (1 opportunity) sits outside both groups. *Interpretation:* a reply or an accepted meeting shows more intent than a form fill. Supplier decarbonisation is a specific, complex problem that buyers want to discuss rather than download.
+**Direct conversations converted best.** Outbound email, conference meetings and the roundtable produced 5 of the 10 opportunities from just 60 leads (8.3% lead to opportunity). Lead forms, the guide, the webinar and nurture emails produced 4 opportunities from 181 leads (2.2%). The organic LinkedIn series (1 opportunity) sits outside both groups. *Interpretation:* a reply or an accepted meeting shows more intent than a form fill. Supplier decarbonisation is a specific, complex problem that buyers want to discuss rather than download. *Limit:* the formats define a lead differently. An outbound email lead is a positive reply or demo request; a volume lead can be a form fill, download or registration. Part of the gap may come from the definition rather than the format.
 
-**Email was the most efficient channel.** It produced 4 opportunities at €2,388 each, fully loaded, about a third of LinkedIn's (€6,583). The outbound sequence to sustainability managers (EM-01) produced 2 on its own. *Interpretation:* one specific problem (supplier data) sent to a named role. The limit is list size and team time, not budget: 86% of email's cost is staff hours.
+**Email was the most efficient channel.** It produced 4 opportunities at €2,388 each, fully loaded, about a third of LinkedIn's €6,583. That LinkedIn figure covers all LinkedIn activity, including the organic series (LI-04). Paid LinkedIn alone (LI-01 to LI-03) cost about €7,838 per opportunity. The outbound sequence to sustainability managers (EM-01) produced 2 on its own. *Interpretation:* one specific problem (supplier data) sent to a named role. The limit is list size and team time, not budget: 86% of email's cost is staff hours.
 
 **Sustainability managers are the core audience.** They accounted for 6 of the 10 opportunities at €3,479 each, fully loaded. Heads of sustainability converted leads better (6.7% against 3.2%) but cost more per opportunity (€6,525), and their pipeline value rests on the €75,000 contract assumption.
 
@@ -41,7 +41,7 @@ Opportunities are the main measure because the pipeline value depends on assumed
 
 ## 4. What didn't work
 
-- **LinkedIn lead forms (LI-01):** 24 leads, 1 opportunity, €6,150 fully loaded. The campaign notes say many leads were students and consultants, so the lead-form format was the problem, not the audience.
+- **LinkedIn lead forms (LI-01):** 24 leads, 1 opportunity, €6,150 fully loaded. The campaign notes say many leads were students and consultants. The lead form may have let in poorly matched contacts, but the data cannot separate the format from the targeting as the cause.
 - **Manufacturers (LI-03):** 10 leads, no opportunities. That is too few to judge the channel. *Interpretation:* paid social may not be reaching manufacturer decision-makers, and manufacturer deals are smaller.
 - **Webinar (EV-01):** 85 leads, 1 opportunity (1.2%). The data doesn't show how registrants were followed up, so that is the first thing to check.
 

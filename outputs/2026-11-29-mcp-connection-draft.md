@@ -39,8 +39,8 @@ The connection also writes: the dataset itself was built, corrected and formatte
 
 ## Why Google Sheets
 
-- **It fits the data.** Campaign performance is tabular and calculated. In Sheets the totals and ratios are live formulas, so anyone can click a number and see how it was derived. A Notion database or a Drive document would hold the figures but not the calculations.
-- **It is where a small marketing team already works.** No analytics or CRM connection exists in this workspace yet. Until one does, a shared sheet is the realistic place where campaign data is collected, and a finance or sales colleague can open it without new software.
+- **It suits campaign modelling.** Campaign performance is tabular and calculated. In Sheets the totals and ratios are live formulas across linked tabs, so anyone can click a number, see how it was derived, and change an assumption such as contract value to test a scenario.
+- **It is a familiar spreadsheet workflow.** No analytics or CRM connection exists in this workspace yet. Until one does, a shared sheet is the realistic place where campaign data is collected, and a finance or sales colleague can open it without new software.
 - **It keeps one source of truth.** Claude Code reads the current version each time instead of working from a pasted copy that goes out of date. If someone changes an input, such as the assumed contract value, the next read reflects it.
 - **It is easy to swap later.** When Made2Flow connects a CRM or ad platform, those exports can land in the same tab structure, and the analysis process stays the same.
 

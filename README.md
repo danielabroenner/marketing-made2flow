@@ -28,11 +28,11 @@ Shared home for Made2Flow's marketing: company and product knowledge, audience a
 
 | Deliverable | File | Status |
 | --- | --- | --- |
-| Competitor brief | `outputs/2026-11-30-competitor-brief-draft.pdf` | Draft |
-| Campaign: LinkedIn post and email | `outputs/2026-11-29-supplier-prioritisation-linkedin-email-draft.md` | Draft |
-| Measurement demo, part A: dataset | `outputs/2026-11-29-q3-marketing-dataset-draft.md` (master copy in Google Sheets) | Draft, fictional data |
-| Measurement demo, part A: performance review | `outputs/2026-11-29-q3-performance-review-draft.md` | Draft, fictional data |
-| Measurement demo, part B: Google Sheets connection | `outputs/2026-11-29-mcp-connection-draft.md` | Draft |
+| Competitor brief | [`outputs/2026-11-30-competitor-brief-draft.pdf`](outputs/2026-11-30-competitor-brief-draft.pdf) | Draft |
+| Campaign: LinkedIn post and email | [`outputs/2026-11-29-supplier-prioritisation-linkedin-email-draft.md`](outputs/2026-11-29-supplier-prioritisation-linkedin-email-draft.md) | Draft |
+| Measurement demo, part A: dataset | [`outputs/2026-11-29-q3-marketing-dataset-draft.md`](outputs/2026-11-29-q3-marketing-dataset-draft.md) (master copy in Google Sheets) | Draft, fictional data |
+| Measurement demo, part A: performance review | [`outputs/2026-11-29-q3-performance-review-draft.md`](outputs/2026-11-29-q3-performance-review-draft.md) | Draft, fictional data |
+| Measurement demo, part B: Google Sheets connection | [`outputs/2026-11-29-mcp-connection-draft.md`](outputs/2026-11-29-mcp-connection-draft.md) | Draft |
 
 ## Ground rules
 
@@ -49,4 +49,4 @@ Shared home for Made2Flow's marketing: company and product knowledge, audience a
 
 ## Status
 
-Under construction (November 2026). Context files are first drafts and list open questions in their gaps sections.
+Completed home assignment; proposals submitted for review. Context files are first drafts and list open questions in their gaps sections.

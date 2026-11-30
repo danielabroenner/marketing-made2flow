@@ -58,7 +58,7 @@ Observed 30 November 2026; LinkedIn checked from a logged-in account. Post count
 | Conversion route | Demo only ("Request a demo with an expert") | Demo, recorded demo, product tour | Demo only | Demo only |
 | Gated content | None | Library of 9 guides (DPP, Eco-Score, regulations, rebaselining, footwear) | Library of 13 items, 3 added Sept–Nov 2026 (DPP, French Environmental Cost, EPR, supplier engagement checklist) | None |
 | Free content and tools | 5 case studies | Regulations Hub, Eco-Score benchmark, free LCA database, comparison pages against carbon accounting tools | 32 blog articles, Legal Hub | Regulations tracker (34 rules, 7 markets), glossary |
-| Publishing in the last 3 months | None seen (site last updated March 2026) | About 7 blog posts, monthly webinars | 11 events and webinars, 12 press items (May–Nov 2026) | Two regulation guides (Sept 2026) |
+| Publishing in the last 3 months | No recent dated website content found (sitemap dates alone do not show the full update history) | About 7 blog posts, monthly webinars | 11 events and webinars, 12 press items (May–Nov 2026) | Two regulation guides (Sept 2026) |
 | Languages | English | English (a few French pages) | English, French, Italian | English |
 | Webinars and events | One partner webinar (RESET Carbon, 10 Nov 2026) | Monthly webinars, often with customers | Product webinars in three languages; trade shows (Textile Exchange, ISPO) | None found |
 | Newsletter | "Coming soon" | Blog email alerts | Quarterly newsletter and LinkedIn newsletter | Email sign-up |

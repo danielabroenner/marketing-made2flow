@@ -65,7 +65,7 @@ Reach and engagement mean different things in each channel (see the Assumptions 
 
 | Channel | Spend | Staff cost | Fully loaded | Leads | Opps | Est. pipeline | Fully loaded cost per opp | Pipeline per €, fully loaded |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| LinkedIn | €11,500 | €8,250 | €19,750 | 65 | 3 | €145,000 | €6,583 | 7.3x |
+| LinkedIn (paid and organic) | €11,500 | €8,250 | €19,750 | 65 | 3 | €145,000 | €6,583 | 7.3x |
 | Email | €1,300 | €8,250 | €9,550 | 77 | 4 | €180,000 | €2,388 | 18.8x |
 | Events & webinars | €7,000 | €9,350 | €16,350 | 113 | 3 | €175,000 | €5,450 | 10.7x |
 | **Total** | **€19,800** | **€25,850** | **€45,650** | **255** | **10** | **€500,000** | **€4,565** | **11.0x** |
@@ -96,7 +96,7 @@ The data is fictional, so these are things the measurement demo can show, not fi
 
 - **Lead volume and lead quality point in different directions.** Events and webinars produce the most leads (113) but the lowest lead-to-opp rate (2.7%). The webinar alone brings 85 leads and one opportunity.
 - **Programme spend flatters staff-heavy channels.** Email looks almost free on spend alone; fully loaded, it is still the most efficient channel but by a far smaller margin.
-- **Paid LinkedIn is the most expensive route to an opportunity** (€6,583 fully loaded), and the manufacturer campaign produced none.
+- **Paid LinkedIn is the most expensive route to an opportunity** (about €7,838 fully loaded across LI-01 to LI-03; €6,583 for all LinkedIn including the organic series), and the manufacturer campaign produced none.
 - **Timing affects the results.** EM-02, EV-02 and EV-03 ran in September, so their opportunities may not have shown up by the 31 October cut-off.
 - **Small numbers.** With 10 opportunities in the quarter, one deal more or less changes a campaign's result completely. Channel decisions need more than one quarter of data.
 - **Contract value is the biggest assumption.** Large-brand campaigns look strong mainly because of the €75k assumption. Changing it on the Assumptions tab shows how much of the pipeline depends on it.
