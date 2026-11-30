@@ -64,4 +64,4 @@ Carbon Trail says its methodology "has been independently assured against the GH
 
 Source links: `outputs/2026-11-29-context-sources.md`.
 
-Detailed competitor research: `outputs/2026-11-29-carbonfact-profile-draft.md`, `outputs/2026-11-29-fairly-made-profile-draft.md` and `outputs/2026-11-29-carbon-trail-profile-draft.md`.
+Detailed competitor research: `outputs/2026-11-29-carbonfact-profile.md`, `outputs/2026-11-29-fairly-made-profile.md` and `outputs/2026-11-29-carbon-trail-profile.md`.

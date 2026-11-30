@@ -1,6 +1,6 @@
 # Competitor profile: Fairly Made
 
-*Internal working draft, checked 29 November 2026; "earlier review" facts not rechecked.*
+*Internal, approved. Checked 29 November 2026; "earlier review" facts not rechecked.*
 
 ## About
 
