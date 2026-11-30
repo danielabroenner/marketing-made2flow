@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "firecrawl": {
+      "command": "sh",
+      "args": [".claude/firecrawl-mcp.sh"]
+    }
+  }
+}
