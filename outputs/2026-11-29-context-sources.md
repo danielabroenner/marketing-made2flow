@@ -74,4 +74,16 @@
 - [Carbon Trail pricing](https://carbontrail.net/pricing/)
 - [Carbon Trail customers](https://carbontrail.net/customers/)
 - [Carbon Trail about us](https://carbontrail.net/about-us/)
+- [Carbonfact sustainability guides](https://www.carbonfact.com/sustainability-guides) (channel check, 2026-11-30)
+- [Carbonfact webinar recordings](https://www.carbonfact.com/webinar-recordings)
+- [Carbonfact comparison pages](https://www.carbonfact.com/compare)
+- [Fairly Made premium contents](https://www.fairlymade.com/premium-contents) (channel check, 2026-11-30)
+- [Fairly Made events](https://www.fairlymade.com/events)
+- [Fairly Made press](https://www.fairlymade.com/media-presse-listing)
+- [Carbon Trail regulations tracker](https://carbontrail.net/textile-laws-regulations-tracker/) (channel check, 2026-11-30)
+- [Carbon Trail demo page](https://carbontrail.net/request-a-demo/)
+- [Google Ads Transparency Center](https://adstransparency.google.com/) (searched by domain for all four companies, 2026-11-30)
+- [Made2Flow × RESET Carbon webinar, 10 Nov 2026](https://www.lrqa.com/en/events/supplier-emissions-scope-3-reporting/)
+- LinkedIn company pages, checked from a logged-in account on 2026-11-30: [Made2Flow](https://www.linkedin.com/company/made2flow/), [Carbonfact](https://www.linkedin.com/company/carbonfact/), [Fairly Made](https://www.linkedin.com/company/fairly-made/), [Carbon Trail](https://www.linkedin.com/company/carbon-trail/)
+- LinkedIn Ad Library, 2026-11-30: [Carbonfact](https://www.linkedin.com/ad-library/search/?companyIds=75770625) (203 ads; 63 in the last 30 days); Made2Flow, Fairly Made and Carbon Trail showed none
 - Full sourced research: `outputs/2026-11-29-carbonfact-profile.md`, `outputs/2026-11-29-fairly-made-profile.md`, `outputs/2026-11-29-carbon-trail-profile.md`

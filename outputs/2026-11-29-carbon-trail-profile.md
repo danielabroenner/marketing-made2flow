@@ -52,3 +52,35 @@ Carbon Trail lists offices in Copenhagen, San Jose and New Delhi ([About](https:
 - **Independent feedback:** None found on [G2](https://www.g2.com/search?query=carbon%20trail), Capterra or Reddit. A [Xero app](https://apps.xero.com/nz/function/carbon-accounting/app/carbontrail/reviews) named "CarbonTrail" (6 undated reviews) excluded (no named developer).
 - **Tier placement:** If the MACC is Enterprise-only (unstated), mid-sized buyers may not get it.
 - **Not rechecked:** the Trust Center assurance claim (no assurer named) and a Made2Flow listing under Supplier Data, which does not establish a partnership.
+- **Social reach (30 Nov 2026):** LinkedIn was read later from a logged-in account. X (login or payment wall) and YouTube (no channel data) could not be read. A New Zealand firm, "CarbonTrail" (Christchurch, 1.2K followers), has a separate LinkedIn page and is excluded.
+- **Paid media:** the LinkedIn Ad Library shows no ads; the Google Ads Transparency Center returned no readable results.
+- **Publishing frequency is a sample:** blog posts carry no dates, and only three regulation guides were date-checked.
+- **Similar names:** a Xero app "CarbonTrail" and an Estonian electronics-footprint firm called Carbon Trail ([Net Zero Compare](https://netzerocompare.com/software/carbon-trail)) are separate companies and are excluded.
+
+## 7. Channels and marketing presence
+
+Observed 30 November 2026 unless stated. Internal working draft.
+
+**Website.** The menu has Product (11 pages in four groups), Resources (blog, glossary, regulations tracker), Pricing, Customers and Company ([homepage](https://carbontrail.net/)). The only conversion call to action is "Book a Demo" or "Request a demo". We found no free trial or free calculator. The demo form asks for name, work email, company, phone and a priority area. Submitting it gives consent to marketing emails ([demo page](https://carbontrail.net/request-a-demo/)). The secondary call to action is an email sign-up on blog posts and the tracker. The site is in English only. Its 24 country pages (US, UK, Germany, France, Italy, Spain) are also in English ([Germany page](https://carbontrail.net/carbon-accounting-software/germany/)).
+
+**Content.** All content is ungated: a blog with explainers and monthly product updates, a glossary, two customer pages (Calida, Deichmann) and a regulations tracker. The tracker lists 34 regulations across 7 markets, with filters by market and status ([tracker](https://carbontrail.net/textile-laws-regulations-tracker/)). We found no gated library, white papers, reports, templates, webinars or podcast in the site map or the site's [llms.txt](https://carbontrail.net/llms.txt). The only item behind a request is the Trust Center assurance report ([Trust Center](https://carbontrail.net/trust-center/)).
+
+**Frequency and themes.** The newest blog post has no date but refers to October 2025 ([post](https://carbontrail.net/blog/can-an-ngo-rate-your-environmental-cost)). The last dated product update is August 2025. Two tracker guides were published on 13 September 2026 ([France anti-fast-fashion law](https://carbontrail.net/textile-regulation/france-anti-fast-fashion-law), [EU EPR schemes](https://carbontrail.net/textile-regulation/eu-member-state-textile-epr-schemes)). Main themes are French environmental cost, DPP and ESPR, textile EPR, product LCA and Scope 3. Our view: regulation guides, not the blog, look like the active channel.
+
+| Channel | What we found (30 Nov 2026) |
+| --- | --- |
+| G2, Capterra, SourceForge | No Carbon Trail listing ([G2](https://www.g2.com/search?query=carbon%20trail), [Capterra](https://www.capterra.com/search/?query=carbon%20trail), [SourceForge](https://sourceforge.net/software/?q=carbon%20trail)) |
+| Trustpilot | No page for carbontrail.net (404) |
+| GetApp, Software Advice | GetApp search returned 404; Software Advice not checked |
+| LinkedIn | [2.4K followers](https://www.linkedin.com/company/carbon-trail/), 11–50 staff, San Jose. 8 posts in the last 3 months, 6 of them reposts of the co-founders' posts: founder-led. Own posts are mostly new hires (checked from a logged-in account, 30 Nov 2026) |
+| X, YouTube | Linked from site; X not accessible; YouTube showed no figures |
+| Instagram, TikTok, Medium, Substack | None linked or found |
+| Partnerships and press | Joint product-claims offer with TrusTrace and Xoriant ([Textile World, 18 Sep 2024](https://www.textileworld.com/textile-world/knitting-apparel/2024/09/trustrace-xoriant-and-carbon-trail-join-forces-to-launch-a-product-claims-solution-for-brands/)); "Backed by" logos incl. Accenture, Microsoft and Google for Startups (vendor claim) |
+| Events, webinars, podcasts | None found |
+| Paid ads | [LinkedIn Ad Library](https://www.linkedin.com/ad-library/search/?companyIds=89782927): no ads found (checked from a logged-in account, 30 Nov 2026). Google Ads: no readable result |
+
+**Implications for Made2Flow (Our view)**
+
+- **Buyers need to know which rules apply to them, and when.** Carbon Trail already covers this with free regulation guides. Made2Flow supports DPP and French environmental cost data. Content on regulation would join a crowded field, so it should lead to the next step: getting supplier data.
+- **Buyers need proof from brands like theirs.** Carbon Trail leans on named-brand quotes, not review sites. The new lead should plan case-led content first, then review profiles as a later test.
+- **Buyers and their suppliers work in many languages.** Made2Flow's supplier questionnaires run in 10+ languages; Carbon Trail's website is English only, which says nothing about its product. Test whether showing a supplier answering in their own language lifts demo requests from sustainability managers.

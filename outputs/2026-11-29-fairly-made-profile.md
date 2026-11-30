@@ -52,3 +52,30 @@ Fairly Made is based in Paris and Milan, was founded in 2018 and raised €15m i
 - **No independent feedback found.** G2 returned 404; search found no Capterra or Reddit reviews. LinkedIn unchecked.
 - **Not public:** prices, supplier terms and named integrations.
 - **Open question:** Do buyers consider Made2Flow alongside Fairly Made or instead of it? This decides add-on or alternative positioning.
+- **Channel check, 30 Nov 2026:** G2 still returns 404 and Trustpilot 404. Capterra returned 403 (blocked). The LinkedIn Ad Library was checked later from a logged-in account. Search found no GetApp, Software Advice or SourceForge listing.
+- **Social figures:** LinkedIn figures were added on 30 Nov 2026 from a logged-in account; post counts use LinkedIn's relative dates, so they are approximate. Instagram and X counts come from a third-party data provider returned through Firecrawl, not the live page. YouTube counts did not load.
+- **Dates:** The blog shows no publication dates. Sitemap dates are edit dates, so blog frequency is a rough estimate. Made2Flow's own channels are in `outputs/2026-11-30-made2flow-channel-audit-draft.md`.
+
+## 7. Channels and marketing presence
+
+All figures observed on 30 November 2026. Counts are from Fairly Made's own pages unless marked third-party.
+
+| Channel | What we observed | Role |
+| --- | --- | --- |
+| Website | Menu: Platform, Why Fairly Made, Resources. Main CTA "Book a demo" (header and hero). Second CTAs "Discover our solutions" and "Log in". No free trial, tool or calculator seen. English, [French](https://fr.fairlymade.com/) and [Italian](https://it.fairlymade.com/) sites ([home](https://www.fairlymade.com/)). | Demo requests |
+| Premium content | 13 items: e-books, e-guides, checklists, briefs, a playbook and an FAQ. Three added Sept–Nov 2026: DPP playbook, French Environmental Cost checklist, EPR eco-modulation brief ([library](https://www.fairlymade.com/premium-contents)). Gated: the latest brief asks for name, email, company, job position and language ([brief](https://www.fairlymade.com/premium-content/eco-modulation-how-your-design-choices-shape-epr-costs)). | Main lead capture |
+| Blog and Legal Hub | 32 blog articles, undated ([blog](https://www.fairlymade.com/blog)). Themes: DPP, French Environmental Cost, PEF, traceability, due diligence. About three pages new or edited since mid-October ([sitemap](https://www.fairlymade.com/sitemap.xml)). | Search and education |
+| Events and webinars | 11 items, 25 Sept–4 Nov 2026. "Fairly Made 3.0" product webinars ran in English, French and Italian, with replays. Trade shows include Textile Exchange Vancouver and ISPO. No upcoming events listed ([events](https://www.fairlymade.com/events)). Past pages exist for Première Vision and Global Fashion Summit 2024–25. | Demand and launches |
+| Newsletter | Quarterly brief, legal alerts, product, events and content updates. "The Fairly Digest" runs on LinkedIn. No archive ([newsletters](https://www.fairlymade.com/newsletters)). | Nurture |
+| Press | 12 items, 12 May–20 Nov 2026. Topics: LVMH Innovation Award (BoF, WWD, Vogue), [Aura Consortium](https://www.fairlymade.com/media-presse-listing) data deal, Control Union, New York office. | Credibility |
+| Social | Instagram: 9,866 followers, about monthly posts Jan–Sept, none seen since 8 Sept 2026. Founders, team and a client (Balzac Paris) appear on camera (third-party data, [Instagram](https://www.instagram.com/fairly_made/)). X: 91 followers (third-party). LinkedIn: [21K followers](https://www.linkedin.com/company/fairly-made/), 51–200 staff, 37 posts in the last 3 months (7 reposts), so about 3 a week. Themes: regulation explainers, events (ISPO, Textile Exchange, NY Climate Week), partnerships (Aura, Control Union), client stories (White Stuff, Dior workshop), hiring. Staff such as the Northern Europe Lead post too (checked from a logged-in account, 30 Nov 2026). YouTube: counts not accessible. No TikTok, Medium or Substack linked. | Brand and hiring |
+| Reviews | No G2, Trustpilot or Capterra listing found. [FeaturedCustomers](https://www.featuredcustomers.com/vendor/fairly-made/testimonials) shows two unlocked testimonials and no rating. | None seen |
+| Paid | Google Ads Transparency Center: "0 ads" for fairlymade.com ([search](https://adstransparency.google.com/?region=anywhere&domain=fairlymade.com)). [LinkedIn Ad Library](https://www.linkedin.com/ad-library/search/?companyIds=18598935): no ads found (checked from a logged-in account, 30 Nov 2026). | None seen on Google |
+
+**What this shows.** Fairly Made runs an education-led funnel. Regulation guides and webinars draw people in. Gated downloads capture contacts. The demo is the only sales CTA. It publishes each key asset in three languages. Press and awards build trust, not review sites. No podcast of its own was found; co-founder Laure Betsch has been a guest on others ([FashionNetwork](https://id.fashionnetwork.com/news/Podcast-Laure-Betsch-of-Fairly-Made-unpacks-sustainable-fashion-challenges,1483022.html), undated).
+
+**Implications for Made2Flow (Our view)**
+
+- **Managers need a clear answer to "which suppliers do we fund first?"** Fairly Made's gated assets focus on rules and labelling. A gated guide or checklist on choosing and costing supplier actions would let the new marketing lead test demand for Made2Flow's planning offer. Count downloads from target job titles that lead to a "Request a demo with an expert" meeting.
+- **Managers have little independent review evidence to go on.** We found no review-site presence for Fairly Made, so peers and named clients carry the proof. A webinar co-presented with a customer, like Fairly Made's client videos, may earn more trust than a G2 listing. Test one before funding review-site work.
+- **Managers want content in their own language.** Fairly Made runs each webinar in three languages. Made2Flow could test one asset in a second language for a priority market, if demand data supports it.
