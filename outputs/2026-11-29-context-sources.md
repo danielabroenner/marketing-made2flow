@@ -74,4 +74,4 @@
 - [Carbon Trail pricing](https://carbontrail.net/pricing/)
 - [Carbon Trail customers](https://carbontrail.net/customers/)
 - [Carbon Trail about us](https://carbontrail.net/about-us/)
-- Full sourced research: `outputs/2026-11-29-carbonfact-profile-draft.md`, `outputs/2026-11-29-fairly-made-profile-draft.md`, `outputs/2026-11-29-carbon-trail-profile-draft.md`
+- Full sourced research: `outputs/2026-11-29-carbonfact-profile.md`, `outputs/2026-11-29-fairly-made-profile.md`, `outputs/2026-11-29-carbon-trail-profile.md`

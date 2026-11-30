@@ -1,6 +1,6 @@
 # Competitor profile: Carbonfact
 
-**Internal working draft, not approved.** Checked 29 November 2026 unless marked.
+**Internal, approved.** Checked 29 November 2026 unless marked.
 
 ## About
 

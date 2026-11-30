@@ -1,6 +1,6 @@
 # Carbon Trail: competitor profile
 
-*Internal working draft, checked 29 November 2026 unless marked.*
+*Internal, approved. Checked 29 November 2026 unless marked.*
 
 Carbon Trail lists offices in Copenhagen, San Jose and New Delhi ([About](https://carbontrail.net/about-us/)). Third-party sources date it to 2022, with an undisclosed April 2025 seed round (not rechecked). It sells carbon accounting, product LCA, digital product passport (DPP), compliance and decarbonisation software to "fashion and retail teams" and to manufacturers ([homepage](https://carbontrail.net/), vendor claims).
 
