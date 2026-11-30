@@ -27,7 +27,7 @@
 
 ## Budget size
 
-The programme budget is €19,800 for the quarter (€45,650 fully loaded). It was cut from €57,100 because that figure did not fit a company of Made2Flow's likely size:
+Programme spend is €19,800 for the quarter against a €20,000 budget (€45,650 fully loaded). It was cut from €57,100 because that figure did not fit a company of Made2Flow's likely size:
 
 - SaaS Capital's 2026 survey of 1,000+ private B2B SaaS companies puts median marketing spend at 8% of ARR: 5% for bootstrapped companies, 10% for equity-backed ones.
 - PitchBook lists Made2Flow with 18 employees, and Tracxn lists no funding rounds (both third-party, unverified).

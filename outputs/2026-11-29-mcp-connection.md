@@ -1,6 +1,6 @@
 # Part B: Connecting Claude Code to Google Sheets
 
-**Status:** The dataset it reads is fictional (see `outputs/2026-11-29-q3-marketing-dataset.md`).
+**Data:** The dataset it reads is fictional (see `outputs/2026-11-29-q3-marketing-dataset.md`).
 **Date:** 29 November 2026
 
 ## Connection
