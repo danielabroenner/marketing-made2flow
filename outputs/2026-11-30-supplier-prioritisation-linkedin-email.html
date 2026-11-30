@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Campaign: LinkedIn Post and Email</title>
+<style>
+  @page { size: A4; margin: 13mm 15mm 12mm 15mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 9.4pt; line-height: 1.42; color: #1c2321; margin: 0; }
+  h1 { font-size: 15pt; margin: 0 0 1mm; color: #0f3d33; }
+  h2 { font-size: 10.2pt; margin: 4mm 0 1.6mm; color: #0f3d33; border-bottom: 1.2px solid #0f3d33; padding-bottom: 0.6mm; }
+  p { margin: 0 0 2mm; }
+  ol { margin: 0 0 2mm; padding-left: 5mm; }
+  li { margin-bottom: 0.8mm; }
+  .meta { color: #55615d; font-size: 7.8pt; margin-bottom: 2.5mm; }
+  .box { background: #eef5f2; border-left: 3px solid #0f3d33; padding: 2mm 3mm; margin: 1.5mm 0 1mm; font-size: 8.3pt; }
+  .box p { margin: 0 0 0.6mm; }
+  .box p:last-child { margin: 0; }
+  .lbl { font-weight: 700; color: #0f3d33; }
+  .card { border: 0.6px solid #c8d1ce; border-radius: 2px; padding: 3mm 3.6mm; margin-bottom: 2mm; break-inside: avoid; }
+  .card .head { font-size: 7.8pt; color: #55615d; border-bottom: 0.6px solid #c8d1ce; padding-bottom: 1.2mm; margin-bottom: 2.2mm; }
+  .card .head b { color: #0f3d33; }
+  .hook { font-weight: 700; }
+  .comment { background: #f4f6f5; border-radius: 2px; padding: 1.6mm 2.4mm; font-size: 8.5pt; margin-top: 1mm; }
+  .var { color: #0f5c8a; }
+  .small { font-size: 7.6pt; color: #55615d; }
+</style>
+</head>
+<body>
+
+<h1>Campaign: supplier prioritisation</h1>
+<div class="meta">Made2Flow marketing · 30 November 2026 · LinkedIn post and prospecting email</div>
+
+<div class="box">
+  <p><span class="lbl">Reader:</span> sustainability manager at a mid-sized European fashion brand considering supplier improvements.</p>
+  <p><span class="lbl">Objective:</span> qualified demo requests.</p>
+  <p><span class="lbl">Message:</span> Prioritise and coordinate decarbonisation.</p>
+  <p><span class="lbl">Status:</span> For review. Not approved, not published, not sent.</p>
+</div>
+
+<h2>1. LinkedIn post (company page)</h2>
+<div class="card">
+  <div class="head"><b>Made2Flow</b> · company page post</div>
+  <p class="hook">Your highest-emitting supplier may not be the best place to start.</p>
+  <p>A footprint shows where emissions occur. To choose what to improve first, ask three more questions of each option:</p>
+  <ol>
+    <li>How much could it reduce within your share of that facility's output?</li>
+    <li>Can the facility realistically make the change, given its machinery, processes and access to funding?</li>
+    <li>What investment or staff time would it take?</li>
+  </ol>
+  <p>An illustrative example: take two dye houses. The larger emitter runs an ageing boiler, and replacing it would be a major capital project its owner hasn't planned for. Assume the smaller one could recover heat from its hot dyeing wastewater with a much smaller investment. Starting there could get a reduction project moving while the boiler discussion continues.</p>
+  <p>Made2Flow compares estimated intervention costs with potential emissions reductions, facility by facility, and gives each supplier recommendations based on its processes, machinery, geography and access to funding.</p>
+  <p style="margin-bottom:1mm">If you're deciding where to start with suppliers, request a demo with an expert. Link in the comments.</p>
+  <div class="comment"><span class="lbl">First comment:</span> Request a demo with an expert: [link to demo form]</div>
+</div>
+
+<h2>2. Prospecting email</h2>
+<div class="card">
+  <div class="head"><b>Subject:</b> Which supplier improvement first?</div>
+  <p>Hi <span class="var">{first_name}</span>,</p>
+  <p>If <span class="var">{company}</span> is planning supplier improvements for next year, you may already know which facilities and processes carry the most emissions. Choosing which change to pursue first is harder, because the options differ in estimated cost, potential reduction and what each facility can realistically take on.</p>
+  <p>At Made2Flow, we set the estimated cost of each intervention next to its potential emissions reduction, with recommendations tailored to each facility's processes and machinery. That gives you a starting point you can explain to colleagues and suppliers, with the estimates behind it.</p>
+  <p>Would a demo focused on supplier prioritisation be useful for your planning?</p>
+  <p style="margin:0"><span class="var">{sender_name}</span><br><span class="var">{sender_role}</span>, Made2Flow</p>
+</div>
+
+<p class="small">Fields in blue are merge fields. The dye-house example is illustrative, not a customer result. Two optional hook variants for the post are in the campaign Markdown file.</p>
+
+</body>
+</html>

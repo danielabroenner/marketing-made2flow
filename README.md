@@ -31,7 +31,7 @@ The five main outputs for the home assignment:
 | Deliverable | Contents |
 | --- | --- |
 | [Competitor brief (PDF)](outputs/2026-11-30-competitor-brief.pdf) | Comparison of Carbonfact, Fairly Made and Carbon Trail, with opportunities for Made2Flow. |
-| [Campaign: LinkedIn post and email](outputs/2026-11-29-supplier-prioritisation-linkedin-email.md) | Campaign aimed at generating qualified demo requests from sustainability managers at mid-sized European fashion brands. |
+| [Campaign: LinkedIn post and email (PDF)](outputs/2026-11-30-supplier-prioritisation-linkedin-email.pdf) | Campaign aimed at generating qualified demo requests from sustainability managers at mid-sized European fashion brands. |
 | [Fictional marketing dataset](outputs/2026-11-29-q3-marketing-dataset.md) | Ten campaigns across three channels, including assumptions and a link to the Google Sheet. |
 | [Q3 performance review](outputs/2026-11-29-q3-performance-review.md) | Analysis of the fictional dataset and recommendations for the following quarter. |
 | [MCP connection demonstration](outputs/2026-11-29-mcp-connection.md) | Google Sheets connection, demonstrated workflow, tool choice and potential future use. |
@@ -46,6 +46,8 @@ These background files provide the research trail and editable sources behind th
 - [Made2Flow channel audit](outputs/2026-11-30-made2flow-channel-audit-draft.md)
 - [Sources supporting the context files](outputs/2026-11-29-context-sources.md)
 - [Editable HTML source for the competitor brief](outputs/2026-11-30-competitor-brief.html)
+- [Campaign working file, with the two optional post variants](outputs/2026-11-29-supplier-prioritisation-linkedin-email.md)
+- [Editable HTML source for the campaign PDF](outputs/2026-11-30-supplier-prioritisation-linkedin-email.html)
 
 ## Ground rules
 
