@@ -14,6 +14,7 @@ Shared home for Made2Flow's marketing: company and product knowledge, audience a
 | Folder / file | Role |
 | --- | --- |
 | `CLAUDE.md` | Operating rules and the map of context files |
+| `APPROACH.md` | How the assignment was approached: key decisions, assumptions and limits |
 | `context/icp-and-personas.md` | Who we sell to: segments, personas, pain points, buying triggers |
 | `context/messaging-and-positioning.md` | What we say: positioning, pillars, claim guardrails, differentiation, objections |
 | `context/product-and-offers.md` | What we sell: capabilities, offers, CTA, product claim boundaries |
@@ -25,6 +26,8 @@ Shared home for Made2Flow's marketing: company and product knowledge, audience a
 | `outputs/` | Deliverables and research, named `YYYY-MM-DD-task-name.md`. Working files keep `-draft` until approved; the submitted deliverables dropped it at submission, which is not an approval |
 
 ## Start here: submitted deliverables
+
+For how the assignment was approached, including the Claude Code, sub-agent, MCP and skill choices and the main assumptions and limits, read [APPROACH.md](APPROACH.md).
 
 The five main outputs for the home assignment:
 
